@@ -92,27 +92,41 @@ const books = [
     {
         id: "cain_and_abel",
         title: "カインとアベル",
-        cover: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Cover",
+        cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/0-1.jpeg",
         scenes: [
-            { id: "1-1", text: "エデンの その を でた アダムと エバは、いっしょうけんめい はたらきました。やがて、ふたりに かわいい あかちゃん が うまれました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-1" },
-            { id: "1-2", text: "おにいちゃんは 「カイン」、おとうとは 「アベル」です。ふたりは ぐんぐん おおきく なりました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-2" },
-            { id: "1-3", text: "カインは、はたけ で おやさい を そだてる おしごと を しています。アベルは、ひつじさん たちの おせわ を しています。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-3" },
-            { id: "2-1", text: "あるひ、ふたりは「かみさま、ありがとう！」と、プレゼントを することに しました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-1" },
-            { id: "2-2", text: "アベルは、「かみさま、いつも みまもってくれて ありがとう！」と、いちばん げんきで だいじな ひつじさんを えらびました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-2" },
-            { id: "2-3", text: "カインは、「とりあえず、はたけ で とれた おやさい を もっていけば いいや」と、あまり こころ を こめずに えらびました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-3" },
-            { id: "3-1", text: "かみさまは、アベルの 「ありがとう」の こころ が こもった プレゼントを みて、とても よろこびました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-1" },
-            { id: "3-2", text: "かみさまは、ほんとうは カインの プレゼントも よろこんで うけとりたいと おもっていました。でも、カインの こころ に ありがとうの きもち が なかったので、うけとる ことが できませんでした。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-2" },
-            { id: "3-3", text: "それを みた カインは「どうして アベル ばっかり ほめるんだ！ずるい！」と、した を むいて ひどく おこって しまいました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-3" },
-            { id: "4-1", text: "かみさまは、やさしく いいました。「カイン、どうして おこっているの？ ただしい こころ を もてば、かお を あげられる はずだよ。わるい こころ に まけては いけないよ。」", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-1" },
-            { id: "4-2", text: "でも、カインは かみさまの ことば を ききません。カインの こころ は「アベルなんて いなくなればいいのに」という きもち で いっぱい に なって しまいました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-2" },
-            { id: "4-3", text: "カインは「アベル、のはら へ いこう」と おとうと を さそいだしました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-3" },
-            { id: "4-4", text: "そして、だれも いない のはら で、アベルを はげしく ぶって しまったのです。アベルは たおれて、うごかなく なって しまいました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-4" },
-            { id: "5-1", text: "かみさまが「カイン、おとうとの アベルは どこに いるの？」と ききました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-1" },
-            { id: "5-2", text: "カインは「わかりません」と、うそ を ついて しまいました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-2" },
-            { id: "5-3", text: "かみさまは、とっても かなしそうに いいました。「なんという ことを したのです。あなたの した わるい ことは、ぜんぶ わかっています。もう ここには いられません。」", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-3" },
-            { id: "6-1", text: "カインは、かぞく から はなれて、とおく へ いく ことに なりました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-1" },
-            { id: "6-2", text: "とおくへ いく カインに、かみさまは『かみさまが まもっている と わかる とくべつ な マーク』を つけて くれました。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-2" },
-            { id: "6-3", text: "わるい ことを してしまった カインの ことも、かみさまは ほんとうは ずっと あいして、まもって くれていたの です。", imagePath: "", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-3" }
+            { id: "0-1", is_video: false, text: "カインと アベル", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/0-1.jpeg" },
+            
+            // セクション1: カインとアベルのたんじょう
+            { id: "1-1", is_video: false, text: "エデンの その を でた アダムと エバは、いっしょうけんめい はたらきました。<br>やがて、ふたりに かわいい こどもたちが うまれました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/1-1.jpeg" },
+            { id: "1-2", is_video: true, text: "おにいちゃんは 「カイン」、おとうとは 「アベル」です。<br>ふたりは ぐんぐん おおきく なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/1-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/1-2.mp4" },
+            { id: "1-3", is_video: true, text: "カインは、はたけ で おやさい を そだてる おしごと を しています。<br>アベルは、ひつじさん たちの おせわ を しています。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/1-3.mp4" },
+            
+            // セクション2: プレゼントのじゅんび
+            { id: "2-1", is_video: false, text: "あるひ、ふたりは「かみさま、ありがとう！」と、プレゼントを することに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg" },
+            { id: "2-2", is_video: true, text: "アベルは、「かみさま、いつも みまもってくれて ありがとう！」と、いちばん げんきで だいじな ひつじさんを えらびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/2-2.mp4" },
+            { id: "2-3", is_video: true, text: "カインは、「とりあえず、はたけ で とれた おやさい を もっていけば いいや」と、あまり こころ を こめずに えらびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/2-3.mp4" },
+            
+            // セクション3: おそなえと かみさまのこたえ
+            { id: "3-1", is_video: false, text: "ふたりは、それぞれ えらんだ プレゼントを おいて、かみさまに おいのり を しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-1.jpeg" },
+            { id: "3-2", is_video: true, text: "かみさまは、アベルの 「ありがとう」の こころ が こもった プレゼントを みて、とても よろこびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/3-2.mp4" },
+            { id: "3-3", is_video: false, text: "かみさまは、ほんとうは カインの プレゼントも よろこんで うけとりたいと おもっていました。<br>でも、カインの こころ に ありがとうの きもち が なかったので、うけとる ことが できませんでした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-3.jpeg" },
+            { id: "3-4", is_video: true, text: "それを みた カインは「どうして アベル ばっかり ほめるんだ！ずるい！」と、した を むいて ひどく おこって しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/3-4.mp4" },
+            
+            // セクション4: かみさまのおしえと かなしいできごと
+            { id: "4-1", is_video: false, text: "かみさまは、やさしく いいました。<br>「カイン、どうして おこっているの？ ただしい こころ を もてば、かお を あげられる はずだよ。わるい こころ に まけては いけないよ。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-1.jpeg" },
+            { id: "4-2", is_video: true, text: "でも、カインは かみさまの ことば を ききません。<br>カインの こころ は「アベルなんて いなくなればいいのに」という きもち で いっぱい に なって しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/4-2.mp4" },
+            { id: "4-3", is_video: false, text: "カインは「アベル、のはら へ いこう」と おとうと を さそいだしました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-3.jpeg" },
+            { id: "4-4", is_video: true, text: "そして、だれも いない のはら で、アベルを はげしく ぶって しまったのです。<br>アベルは たおれて、うごかなく なって しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/4-4.mp4" },
+            
+            // セクション5: かみさまのといかけ
+            { id: "5-1", is_video: true, text: "かみさまが「カイン、おとうとの アベルは どこに いるの？」と ききました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/5-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/5-1.mp4" },
+            { id: "5-2", is_video: false, text: "カインは「わかりません」と、うそ を ついて しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/5-2.jpeg" },
+            { id: "5-3", is_video: true, text: "かみさまは、とっても かなしそうに いいました。<br>「なんという ことを したのです。あなたの した わるい ことは、ぜんぶ わかっています。もう ここには いられません。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/5-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/5-3.mp4" },
+            
+            // セクション6: たびだちと かみさまのあい
+            { id: "6-1", is_video: true, text: "カインは、かぞく から はなれて、とおく へ いく ことに なりました。<br>おにわ の そとは、チクチクする くさ が あったり、ごはん を つくるのも とっても たいへん でした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/6-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/6-1.mp4" },
+            { id: "6-2", is_video: false, text: "とおくへ いく カインに、かみさまは『かみさまが まもっている と わかる とくべつ な マーク』を つけて くれました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/6-2.jpeg" },
+            { id: "6-3", is_video: true, text: "わるい ことを してしまった カインの ことも、かみさまは ほんとうは ずっと あいして、まもって くれていたの です。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/6-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/6-3.mp4" }
         ]
     },
     {
