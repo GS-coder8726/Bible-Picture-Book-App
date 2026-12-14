@@ -4,18 +4,18 @@ const books = [
         title: "天地創造",
         cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/image9-8.jpeg",
         scenes: [
-            { id: "c-1", text: "むかしむかし、せかいは なーんにも なかった。<br>まっくら で、とっても しずかな ばしょ。<br>でも、だいじょうぶ！ かみさま が いたよ。<br>かみさまは とっても やさしくて、 みんなの ことが だいすき。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-52.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video-51.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1" },
-            { id: "c-2", text: "『そうだ！ みんなと いっしょに あそべる、 すてきな せかい を つくろう！』<br>かみさまは わくわく しました。<br>まっくらな やみのなか で しあわせな せかい を つくるため たくさん かんがえました。<br>さあ、かみさま の すごい おしごと、 はじまり はじまり！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-69.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%282%29-68.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2" },
-            { id: "c-3", text: "かみさまは、まず、こう いいました。<br>『ひかり あれ！』", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/image5-12.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3" },
-            { id: "c-4", text: "すると、どうでしょう！ まっくらだった せかい が、 ぴかーっ！ と あかるく なりました。<br>かみさまは、あかるい じかん を 『おひる』、 くらい じかん を 『よる』 と よぶことに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-73.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%283%29-72.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4" },
-            { id: "c-5", text: "つぎに、かみさまは、 あおくて ひろーい 『そら』 を つくりました。<br>みず を ぐぐーっと あつめて、 ざぶーん！ 『うみ』 に しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-97.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%284%29-96.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5" },
-            { id: "c-6", text: "かわいた ところ は、 しっかりとした 『だいち』 に なりました。<br>かみさまは これ を みて、 『うん、とっても よし！』と、 にっこり わらって いいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-100.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/Aerial_photography_timelapse_202512011346-99.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6" },
-            { id: "c-7", text: "そして かみさまは、だいち に やさしく こえ を かけました。<br>さあ、げんきな き や くさ や おはなたち でてきなさい！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-106.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/The_character_is_202512011440-105.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+7" },
-            { id: "c-8", text: "すると、 にょき！ にょきにょき！ ちいさな くさ が うまれました。<br>ぐんぐん ぐーん！ おおきな き も そだちました。<br>かわいい おはな も、いっぱい！ あかい りんご や、きいろい バナナ、 おいしい くだもの も、たくさん なりました。<br>せかいは きれいな みどり で いっぱいです！<br>かみさまは これ を みて、 『うん、とっても よし！』と、 またまた にっこり しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-114.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/Green_grass_sprouts_202512011447-113.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+8" },
-            { id: "c-9", text: "さあ、つぎは げんきな おともだち の ばんだ！<br>かみさまは、つぎつぎに おともだち を よびました。<br>『うみの ともだち、おいで！』<br>すいすい～っ と おさかなたち。 おおきな くじら も ぷはーっ！<br>『そら の ともだち、おいで！』<br>ぱたぱた～っ と とりたちが、 おおぞら へ とんで いきます。<br>『だいち の ともだち、おいで！』<br>とことこ うさぎさん、どっしん ぞうさん！ みんな げんきに かけだしました。<br>かみさまは、みんなが げんき いっぱい なのを みて、 とっても うれしく なりました。<br>『うん、みんな とっても よし！』", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-117.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/The_yellow_character_202512011501-116.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+9" },
-            { id: "c-10", text: "さあ、いよいよ、 いちばん だいじな、 かみさま の 『こども』 を つくります。<br>かみさまは、じぶん に そっくりな、 とくべつな こども を つくろう と おもいました。<br>だいち の つち を あつめて、 やさしく、からだ を つくりました。 『おとこのこ』 です。<br>かみさまが、そーっと いき を ふーっ と ふきかけると、 あったかい こころ が ぽっ と うまれました。<br>かみさまは、もうひとり、 なかよしの ともだち も つくりました。 『おんなのこ』 です。<br>かみさま は みんな の ことが だいすき 。みんなと おはなし できるように しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-127.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%286%29-126.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+10" },
-            { id: "c-11", text: "かみさまは、うまれた ふたり を みて、 いままで で いちばん おおきな こえ で いいました。<br>『とっても よかった！』<br>かみさまは、ふたり を やさしく みつめて、 おはなし しました。<br>『ふたり とも、なかよく くらしなさい』<br>『そして、この せかい の どうぶつ や おはな たち は すべて あなたたち のために つくったんだよ』<br>みんな を たいせつ に してね。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-160.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%282%29-159.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+11" },
-            { id: "c-12", text: "こうして かみさまは この うつくしい せかい を ぜーんぶ つくり おえました。<br>おはな も とり も どうぶつ も みんな なかよく くらす すてきな せかい が はじまりました。<br>この えほん を よんでいる みんな も かみさまが つくった だいじな だいじな 『こども』 です。<br>かみさまが つくった この せかい と まわりの ひと どうぶつたち みんなを たいせつ に しようね。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-135.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video-134.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+12" }
+            { id: "c-1", transition: "crossfade", text: "むかしむかし、せかいは なーんにも なかった。<br>まっくら で、とっても しずかな ばしょ。<br>でも、だいじょうぶ！ かみさま が いたよ。<br>かみさまは とっても やさしくて、 みんなの ことが だいすき。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-52.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video-51.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1" },
+            { id: "c-2", transition: "zoom-dissolve", text: "『そうだ！ みんなと いっしょに あそべる、 すてきな せかい を つくろう！』<br>かみさまは わくわく しました。<br>まっくらな やみのなか で しあわせな せかい を つくるため たくさん かんがえました。<br>さあ、かみさま の すごい おしごと、 はじまり はじまり！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-69.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%282%29-68.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2" },
+            { id: "c-3", transition: "dark-fade", text: "かみさまは、まず、こう いいました。<br>『ひかり あれ！』", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/image5-12.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3" },
+            { id: "c-4", transition: "light-bloom", text: "すると、どうでしょう！ まっくらだった せかい が、 ぴかーっ！ と あかるく なりました。<br>かみさまは、あかるい じかん を 『おひる』、 くらい じかん を 『よる』 と よぶことに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-73.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%283%29-72.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4" },
+            { id: "c-5", transition: "iris-open", text: "つぎに、かみさまは、 あおくて ひろーい 『そら』 を つくりました。<br>みず を ぐぐーっと あつめて、 ざぶーん！ 『うみ』 に しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-97.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%284%29-96.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5" },
+            { id: "c-6", transition: "soft-wipe", text: "かわいた ところ は、 しっかりとした 『だいち』 に なりました。<br>かみさまは これ を みて、 『うん、とっても よし！』と、 にっこり わらって いいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-100.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/Aerial_photography_timelapse_202512011346-99.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6" },
+            { id: "c-7", transition: "zoom-dissolve", text: "そして かみさまは、だいち に やさしく こえ を かけました。<br>さあ、げんきな き や くさ や おはなたち でてきなさい！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-106.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/The_character_is_202512011440-105.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+7" },
+            { id: "c-8", transition: "iris-open", text: "すると、 にょき！ にょきにょき！ ちいさな くさ が うまれました。<br>ぐんぐん ぐーん！ おおきな き も そだちました。<br>かわいい おはな も、いっぱい！ あかい りんご や、きいろい バナナ、 おいしい くだもの も、たくさん なりました。<br>せかいは きれいな みどり で いっぱいです！<br>かみさまは これ を みて、 『うん、とっても よし！』と、 またまた にっこり しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-114.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/Green_grass_sprouts_202512011447-113.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+8" },
+            { id: "c-9", transition: "soft-wipe", text: "さあ、つぎは げんきな おともだち の ばんだ！<br>かみさまは、つぎつぎに おともだち を よびました。<br>『うみの ともだち、おいで！』<br>すいすい～っ と おさかなたち。 おおきな くじら も ぷはーっ！<br>『そら の ともだち、おいで！』<br>ぱたぱた～っ と とりたちが、 おおぞら へ とんで いきます。<br>『だいち の ともだち、おいで！』<br>とことこ うさぎさん、どっしん ぞうさん！ みんな げんきに かけだしました。<br>かみさまは、みんなが げんき いっぱい なのを みて、 とっても うれしく なりました。<br>『うん、みんな とっても よし！』", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-117.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/The_yellow_character_202512011501-116.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+9" },
+            { id: "c-10", transition: "zoom-dissolve", text: "さあ、いよいよ、 いちばん だいじな、 かみさま の 『こども』 を つくります。<br>かみさまは、じぶん に そっくりな、 とくべつな こども を つくろう と おもいました。<br>だいち の つち を あつめて、 やさしく、からだ を つくりました。 『おとこのこ』 です。<br>かみさまが、そーっと いき を ふーっ と ふきかけると、 あったかい こころ が ぽっ と うまれました。<br>かみさまは、もうひとり、 なかよしの ともだち も つくりました。 『おんなのこ』 です。<br>かみさま は みんな の ことが だいすき 。みんなと おはなし できるように しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-127.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%286%29-126.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+10" },
+            { id: "c-11", transition: "light-bloom", text: "かみさまは、うまれた ふたり を みて、 いままで で いちばん おおきな こえ で いいました。<br>『とっても よかった！』<br>かみさまは、ふたり を やさしく みつめて、 おはなし しました。<br>『ふたり とも、なかよく くらしなさい』<br>『そして、この せかい の どうぶつ や おはな たち は すべて あなたたち のために つくったんだよ』<br>みんな を たいせつ に してね。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-160.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video%20%282%29-159.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+11" },
+            { id: "c-12", transition: "crossfade", text: "こうして かみさまは この うつくしい せかい を ぜーんぶ つくり おえました。<br>おはな も とり も どうぶつ も みんな なかよく くらす すてきな せかい が はじまりました。<br>この えほん を よんでいる みんな も かみさまが つくった だいじな だいじな 『こども』 です。<br>かみさまが つくった この せかい と まわりの ひと どうぶつたち みんなを たいせつ に しようね。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/posterImage-135.png", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/images/creation/video-134.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+12" }
         ]
     },
     {
@@ -23,33 +23,33 @@ const books = [
         title: "三大祝福",
         cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B30%E2%88%921.jpeg",
         scenes: [
-            { id: "0-1", text: "かみさまの こども アダムと エバ 〜かみさまとの おやくそく〜", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B30%E2%88%921.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+0-1" },
-            { id: "1-1", text: "広い広い エデンの園で、アダムと エバは 生まれました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-1" },
-            { id: "1-2", text: "「アダム、エバ。はじめまして！ ずっと いっしょだよ」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%922.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-2" },
-            { id: "1-3", text: "かみさまは、ふたりの おとうさんで、おかあさんです。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-3" },
-            { id: "1-4", text: "ふたりは、かみさまの 手を ぎゅっと にぎって、おさんぽ するのが 大好き！", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-4" },
-            { id: "2-1", text: "アダムと エバは、かみさま みたいに、おたがいに たすけあい みんなを よろこばせたいと おもいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%921.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-1" },
-            { id: "2-2", text: "そんな ふたりも、ときには ころんで 泣いてしまう ことが ありました。すると かみさまは、心配して、急いで かけよりました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%922.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-2" },
-            { id: "2-3", text: "ふたりが きれいな お花を 見つけて 笑うと、かみさまも いっしょに にっこり わらいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-3" },
-            { id: "2-4", text: "かみさまと おなじ 気持ちを しって、ふたりの こころは「愛」で ぽかぽかに なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%925.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-4" },
-            { id: "2-5", text: "「ねえねえ、みんなは どんな ときに うれしくなるの？」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-5" },
-            { id: "3-1", text: "かみさまと アダムと エバには 夢が ありました。キラキラした すてきな お兄さんと お姉さんに なって", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-1" },
-            { id: "3-2", text: "立派な 大人に なって", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%922.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-2" },
-            { id: "3-3", text: "おたがいを 大切に 思い かみさまの 前で 手を つなごう！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-3" },
-            { id: "3-4", text: "「ずっとずっと、かみさまといっしょだね。ふたりでしあわせになろう」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-4" },
-            { id: "4-1", text: "かみさまとの おやくそく どおり、ずっと なかよく くらそう！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%921.jpeg?v=2", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-1" },
-            { id: "4-2", text: "そして いつの 日か かわいい 赤ちゃんが 生まれるよ", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%922.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-2" },
-            { id: "4-3", text: "「みんな、生まれてきてくれて ありがとう！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-3" },
-            { id: "4-4", text: "かみさまも いっしょに、笑顔 あふれる しあわせな お家を 作ろう！これが、かみさまと アダムと エバの 夢 でした。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-4" },
-            { id: "5-1", text: "「アダム、エバ。この 広い 世界を、みんなで 守っていこうね」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%921.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-1" },
-            { id: "5-2", text: "ふたりは、どうぶつたちと おはなしをして、お花や 木を やさしく なでてあげました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%922.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-2" },
-            { id: "5-3", text: "「きみたちは、神様の 大切な 宝物だよ」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%923.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-3" },
-            { id: "5-4", text: "せかいじゅうの すべての ものが、ふたりの 愛に つつまれて、キラキラ 輝きだしました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%924.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-4" },
-            { id: "6-1", text: "「かみさま、わたしたち が いっしょに 幸せな世界を つくっていくよ！」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-1" },
-            { id: "6-2", text: "アダムと エバ、そして たくさんの 子どもたち。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%922.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-2" },
-            { id: "6-3", text: "みんなが、おたがいの 笑顔の ために、何かを してあげるのが 大好き！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-3" },
-            { id: "6-4", text: "だれかの ために 優しく すると、せかいじゅうが、かみさまの「愛」で、ふわふわ ぽっかぽかに なりました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-4" },
-            { id: "6-5", text: "「みんなも、まわりの お友だちに たくさん 優しく してあげてね！」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-5" }
+            { id: "0-1", transition: "crossfade", text: "かみさまの こども アダムと エバ 〜かみさまとの おやくそく〜", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B30%E2%88%921.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+0-1" },
+            { id: "1-1", transition: "page-turn", text: "広い広い エデンの園で、アダムと エバは 生まれました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-1" },
+            { id: "1-2", transition: "zoom-dissolve", text: "「アダム、エバ。はじめまして！ ずっと いっしょだよ」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%922.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-2" },
+            { id: "1-3", transition: "crossfade", text: "かみさまは、ふたりの おとうさんで、おかあさんです。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-3" },
+            { id: "1-4", transition: "soft-wipe", text: "ふたりは、かみさまの 手を ぎゅっと にぎって、おさんぽ するのが 大好き！", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-4" },
+            { id: "2-1", transition: "page-turn", text: "アダムと エバは、かみさま みたいに、おたがいに たすけあい みんなを よろこばせたいと おもいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%921.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-1" },
+            { id: "2-2", transition: "dark-fade", text: "そんな ふたりも、ときには ころんで 泣いてしまう ことが ありました。すると かみさまは、心配して、急いで かけよりました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%922.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-2" },
+            { id: "2-3", transition: "zoom-dissolve", text: "ふたりが きれいな お花を 見つけて 笑うと、かみさまも いっしょに にっこり わらいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-3" },
+            { id: "2-4", transition: "light-bloom", text: "かみさまと おなじ 気持ちを しって、ふたりの こころは「愛」で ぽかぽかに なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%925.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-4" },
+            { id: "2-5", transition: "crossfade", text: "「ねえねえ、みんなは どんな ときに うれしくなるの？」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-5" },
+            { id: "3-1", transition: "page-turn", text: "かみさまと アダムと エバには 夢が ありました。キラキラした すてきな お兄さんと お姉さんに なって", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-1" },
+            { id: "3-2", transition: "soft-wipe", text: "立派な 大人に なって", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%922.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-2" },
+            { id: "3-3", transition: "zoom-dissolve", text: "おたがいを 大切に 思い かみさまの 前で 手を つなごう！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-3" },
+            { id: "3-4", transition: "light-bloom", text: "「ずっとずっと、かみさまといっしょだね。ふたりでしあわせになろう」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-4" },
+            { id: "4-1", transition: "page-turn", text: "かみさまとの おやくそく どおり、ずっと なかよく くらそう！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%921.jpeg?v=2", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-1" },
+            { id: "4-2", transition: "iris-open", text: "そして いつの 日か かわいい 赤ちゃんが 生まれるよ", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%922.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-2" },
+            { id: "4-3", transition: "zoom-dissolve", text: "「みんな、生まれてきてくれて ありがとう！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-3" },
+            { id: "4-4", transition: "crossfade", text: "かみさまも いっしょに、笑顔 あふれる しあわせな お家を 作ろう！これが、かみさまと アダムと エバの 夢 でした。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-4" },
+            { id: "5-1", transition: "page-turn", text: "「アダム、エバ。この 広い 世界を、みんなで 守っていこうね」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%921.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-1" },
+            { id: "5-2", transition: "soft-wipe", text: "ふたりは、どうぶつたちと おはなしをして、お花や 木を やさしく なでてあげました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%922.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-2" },
+            { id: "5-3", transition: "zoom-dissolve", text: "「きみたちは、神様の 大切な 宝物だよ」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%923.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-3" },
+            { id: "5-4", transition: "light-bloom", text: "せかいじゅうの すべての ものが、ふたりの 愛に つつまれて、キラキラ 輝きだしました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%924.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-4" },
+            { id: "6-1", transition: "page-turn", text: "「かみさま、わたしたち が いっしょに 幸せな世界を つくっていくよ！」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-1" },
+            { id: "6-2", transition: "iris-open", text: "アダムと エバ、そして たくさんの 子どもたち。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%922.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-2" },
+            { id: "6-3", transition: "crossfade", text: "みんなが、おたがいの 笑顔の ために、何かを してあげるのが 大好き！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%923.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-3" },
+            { id: "6-4", transition: "light-bloom", text: "だれかの ために 優しく すると、せかいじゅうが、かみさまの「愛」で、ふわふわ ぽっかぽかに なりました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-4" },
+            { id: "6-5", transition: "zoom-dissolve", text: "「みんなも、まわりの お友だちに たくさん 優しく してあげてね！」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/videos/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-5" }
         ]
     },
     {
@@ -57,36 +57,36 @@ const books = [
         title: "失楽園",
         cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/0%E2%88%921%E8%A1%A8%E7%B4%99.jpeg",
         scenes: [
-            { id: "0-1", text: "アダムと エバ 〜エデンの そのの おやくそく〜", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/0%E2%88%921%E8%A1%A8%E7%B4%99.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+0-1" },
-            { id: "1-1", text: "アダムと エバは、ぽかぽか あたたかい「エデンの その」で、なかよく くらしていました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/1%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-1" },
-            { id: "1-2", text: "おにわ には、あまーい くだもの や、きれいな おはな が いっぱい！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/1%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-2" },
-            { id: "1-3", text: "かみさまは ふたりに いいました。「ここにある きのみ は、どれでも たべて いいんだよ。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/1%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-3" },
-            { id: "1-4", text: "「でもね、おにわの まんなか にある きのみ だけは、ぜったいに たべないでね。おやくそく だよ。」", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/1%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-4" },
-            { id: "1-5", text: "ふたりは げんきに おへんじ しました。「はーい！ かみさまとの おやくそく、まもるよ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/1%E2%88%925.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-5" },
-            { id: "2-1", text: "あるひ、エバが ひとりで いると、するする〜っと へびさんが やってきました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/2%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-1" },
-            { id: "2-2", text: "へびさんは いいました。「ねえ、エバ。かみさまは、きのみ を ぜんぶ たべちゃ ダメって いったの？」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/2%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-2" },
-            { id: "2-3", text: "「ううん、まんなかの きのみ だけは、ダメだって。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/2%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-3" },
-            { id: "2-4", text: "へびさんは にやりと わらって いいました。「え〜！ たべても だいじょうぶ だよ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/2%E2%88%924.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-4" },
-            { id: "2-5", text: "「それを たべたら、かみさまみたいに すごく なれるんだよ。とっても おいしいよ？」", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/2%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-5" },
-            { id: "3-1", text: "エバは、その きのみ を じーっと みつめました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/3%E2%88%921.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-1" },
-            { id: "3-2", text: "「なんだか、とっても おいしそう…。すこし だけなら、いいかな？」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/3%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-2" },
-            { id: "3-3", text: "エバは、とうとう きのみ を パクリ！ と たべて しまいました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/3%E2%88%923.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-3" },
-            { id: "3-4", text: "「アダム！ これ、とっても おいしいわ！ あなたも たべてみて！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/3%E2%88%924.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-4" },
-            { id: "3-5", text: "アダムも、「ダメだよ」と おもいながら、エバから もらった きのみ を… パクリ！ と たべて しまいました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/3%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-5" },
-            { id: "4-1", text: "そのとき、ふたりの こころ が ドキッ！ と しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/4%E2%88%921.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-1" },
-            { id: "4-2", text: "ふたりは、かみさまとの おやくそく を やぶってしまった ことが、とても こわく なり、はっぱ で からだ を かくしました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/4%E2%88%922.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-2" },
-            { id: "4-3", text: "「ああ、どうしよう！ かみさまとの おやくそく を やぶってしまった…！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/4%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-3" },
-            { id: "4-4", text: "その時、「アダム、エバ、どこに いるの？」と、かみさまの やさしい こえ が きこえました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/4%E2%88%924.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-4" },
-            { id: "4-5", text: "ふたりは こわく なって、きの うしろに コソコソと かくれました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/4%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-5" },
-            { id: "5-1", text: "かみさまは、ふたりが おやくそく を やぶったことを しって、とっても かなしい おかお を しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/5%E2%88%921.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-1" },
-            { id: "5-2", text: "「どうして、たべては いけないと いった きのみ を たべてしまったの？」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/5%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-2" },
-            { id: "5-3", text: "アダムは「エバが くれたからです」と いい、エバは「へびさんが いいよって いったからです」と いいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/5%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-3" },
-            { id: "5-4", text: "かみさまは、かなしそうに いいました。「おやくそくを やぶってしまったから、もう ここには いられません。」<br>ふたりは、だいすきな エデンのその から でていく ことに なりました。とぼとぼ、とぼとぼ…。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/5%E2%88%924%265%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-4" },
-            { id: "6-1", text: "おにわ の そとは、チクチクする くさ が あったり、ごはん を つくるのも とっても たいへん でした。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/6%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-1" },
-            { id: "6-2", text: "ふたりは「かみさまの おやくそくを まもっていれば よかったな」と、えんえん なきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/6%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-2" },
-            { id: "6-3", text: "でも、かみさまは ふたりに、あたたかい「どうぶつの かわ の おようふく」を つくって やさしく きせて くれました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/6%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-3" },
-            { id: "6-4", text: "かみさまは、だいじな き を まもるため、おにわの いりぐちに てんしさん と、もえさかる ほのお の けん を おきました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/6%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-4" },
-            { id: "6-5", text: "ふたりは もう おにわ には もどれません。でも、この あたたかい おようふく は「かみさまは ずっと ふたりが だいすき だよ」という しるし なのです。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/6%E2%88%925.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-5" }
+            { id: "0-1", transition: "crossfade", text: "アダムと エバ 〜エデンの そのの おやくそく〜", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/0%E2%88%921%E8%A1%A8%E7%B4%99.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+0-1" },
+            { id: "1-1", transition: "page-turn", text: "アダムと エバは、ぽかぽか あたたかい「エデンの その」で、なかよく くらしていました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/1%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-1" },
+            { id: "1-2", transition: "iris-open", text: "おにわ には、あまーい くだもの や、きれいな おはな が いっぱい！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/1%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-2" },
+            { id: "1-3", transition: "crossfade", text: "かみさまは ふたりに いいました。「ここにある きのみ は、どれでも たべて いいんだよ。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/1%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-3" },
+            { id: "1-4", transition: "zoom-dissolve", text: "「でもね、おにわの まんなか にある きのみ だけは、ぜったいに たべないでね。おやくそく だよ。」", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/1%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-4" },
+            { id: "1-5", transition: "crossfade", text: "ふたりは げんきに おへんじ しました。「はーい！ かみさまとの おやくそく、まもるよ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/1%E2%88%925.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-5" },
+            { id: "2-1", transition: "dark-fade", text: "あるひ、エバが ひとりで いると、するする〜っと へびさんが やってきました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/2%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-1" },
+            { id: "2-2", transition: "crossfade", text: "へびさんは いいました。「ねえ、エバ。かみさまは、きのみ を ぜんぶ たべちゃ ダメって いったの？」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/2%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-2" },
+            { id: "2-3", transition: "crossfade", text: "「ううん、まんなかの きのみ だけは、ダメだって。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/2%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-3" },
+            { id: "2-4", transition: "zoom-dissolve", text: "へびさんは にやりと わらって いいました。「え〜！ たべても だいじょうぶ だよ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/2%E2%88%924.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-4" },
+            { id: "2-5", transition: "crossfade", text: "「それを たべたら、かみさまみたいに すごく なれるんだよ。とっても おいしいよ？」", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/2%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-5" },
+            { id: "3-1", transition: "page-turn", text: "エバは、その きのみ を じーっと みつめました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/3%E2%88%921.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-1" },
+            { id: "3-2", transition: "zoom-dissolve", text: "「なんだか、とっても おいしそう…。すこし だけなら、いいかな？」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/3%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-2" },
+            { id: "3-3", transition: "dark-fade", text: "エバは、とうとう きのみ を パクリ！ と たべて しまいました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/3%E2%88%923.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-3" },
+            { id: "3-4", transition: "crossfade", text: "「アダム！ これ、とっても おいしいわ！ あなたも たべてみて！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/3%E2%88%924.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-4" },
+            { id: "3-5", transition: "dark-fade", text: "アダムも、「ダメだよ」と おもいながら、エバから もらった きのみ を… パクリ！ と たべて しまいました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/3%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-5" },
+            { id: "4-1", transition: "page-turn", text: "そのとき、ふたりの こころ が ドキッ！ と しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/4%E2%88%921.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-1" },
+            { id: "4-2", transition: "crossfade", text: "ふたりは、かみさまとの おやくそく を やぶってしまった ことが、とても こわく なり、はっぱ で からだ を かくしました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/4%E2%88%922.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-2" },
+            { id: "4-3", transition: "zoom-dissolve", text: "「ああ、どうしよう！ かみさまとの おやくそく を やぶってしまった…！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/4%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-3" },
+            { id: "4-4", transition: "light-bloom", text: "その時、「アダム、エバ、どこに いるの？」と、かみさまの やさしい こえ が きこえました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/4%E2%88%924.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-4" },
+            { id: "4-5", transition: "soft-wipe", text: "ふたりは こわく なって、きの うしろに コソコソと かくれました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/4%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-5" },
+            { id: "5-1", transition: "dark-fade", text: "かみさまは、ふたりが おやくそく を やぶったことを しって、とっても かなしい おかお を しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/5%E2%88%921.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-1" },
+            { id: "5-2", transition: "crossfade", text: "「どうして、たべては いけないと いった きのみ を たべてしまったの？」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/5%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-2" },
+            { id: "5-3", transition: "crossfade", text: "アダムは「エバが くれたからです」と いい、エバは「へびさんが いいよって いったからです」と いいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/5%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-3" },
+            { id: "5-4", transition: "dark-fade", text: "かみさまは、かなしそうに いいました。「おやくそくを やぶってしまったから、もう ここには いられません。」<br>ふたりは、だいすきな エデンのその から でていく ことに なりました。とぼとぼ、とぼとぼ…。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/5%E2%88%924%265%E2%88%925.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-4" },
+            { id: "6-1", transition: "page-turn", text: "おにわ の そとは、チクチクする くさ が あったり、ごはん を つくるのも とっても たいへん でした。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/6%E2%88%921.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-1" },
+            { id: "6-2", transition: "crossfade", text: "ふたりは「かみさまの おやくそくを まもっていれば よかったな」と、えんえん なきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/6%E2%88%922.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-2" },
+            { id: "6-3", transition: "light-bloom", text: "でも、かみさまは ふたりに、あたたかい「どうぶつの かわ の おようふく」を つくって やさしく きせて くれました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/6%E2%88%923.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-3" },
+            { id: "6-4", transition: "soft-wipe", text: "かみさまは、だいじな き を まもるため、おにわの いりぐちに てんしさん と、もえさかる ほのお の けん を おきました。", imagePath: "", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/videos/6%E2%88%924.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-4" },
+            { id: "6-5", transition: "zoom-dissolve", text: "ふたりは もう おにわ には もどれません。でも、この あたたかい おようふく は「かみさまは ずっと ふたりが だいすき だよ」という しるし なのです。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/paradise-lost/images/6%E2%88%925.jpeg", videoPath: "", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-5" }
         ]
     },
     {
@@ -94,39 +94,39 @@ const books = [
         title: "カインとアベル",
         cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/0-1.jpeg",
         scenes: [
-            { id: "0-1", is_video: false, text: "カインと アベル", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/0-1.jpeg" },
+            { id: "0-1", is_video: false, transition: "crossfade", text: "カインと アベル", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/0-1.jpeg" },
             
             // セクション1: カインとアベルのたんじょう
-            { id: "1-1", is_video: false, text: "エデンの その を でた アダムと エバは、いっしょうけんめい はたらきました。<br>やがて、ふたりに かわいい こどもたちが うまれました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/1-1.jpeg" },
-            { id: "1-2", is_video: true, text: "おにいちゃんは 「カイン」、おとうとは 「アベル」です。<br>ふたりは ぐんぐん おおきく なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/1-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/1-2.mp4" },
-            { id: "1-3", is_video: true, text: "カインは、はたけ で おやさい を そだてる おしごと を しています。<br>アベルは、ひつじさん たちの おせわ を しています。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/1-3.mp4" },
+            { id: "1-1", is_video: false, transition: "page-turn", text: "エデンの その を でた アダムと エバは、いっしょうけんめい はたらきました。<br>やがて、ふたりに かわいい こどもたちが うまれました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/1-1.jpeg" },
+            { id: "1-2", is_video: true, transition: "soft-wipe", text: "おにいちゃんは 「カイン」、おとうとは 「アベル」です。<br>ふたりは ぐんぐん おおきく なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/1-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/1-2.mp4" },
+            { id: "1-3", is_video: true, transition: "crossfade", text: "カインは、はたけ で おやさい を そだてる おしごと を しています。<br>アベルは、ひつじさん たちの おせわ を しています。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/1-3.mp4" },
             
             // セクション2: プレゼントのじゅんび
-            { id: "2-1", is_video: false, text: "あるひ、ふたりは「かみさま、ありがとう！」と、プレゼントを することに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg" },
-            { id: "2-2", is_video: true, text: "アベルは、「かみさま、いつも みまもってくれて ありがとう！」と、いちばん げんきで だいじな ひつじさんを えらびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/2-2.mp4" },
-            { id: "2-3", is_video: true, text: "カインは、「とりあえず、はたけ で とれた おやさい を もっていけば いいや」と、あまり こころ を こめずに えらびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/2-3.mp4" },
+            { id: "2-1", is_video: false, transition: "page-turn", text: "あるひ、ふたりは「かみさま、ありがとう！」と、プレゼントを することに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg" },
+            { id: "2-2", is_video: true, transition: "zoom-dissolve", text: "アベルは、「かみさま、いつも みまもってくれて ありがとう！」と、いちばん げんきで だいじな ひつじさんを えらびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/2-2.mp4" },
+            { id: "2-3", is_video: true, transition: "crossfade", text: "カインは、「とりあえず、はたけ で とれた おやさい を もっていけば いいや」と、あまり こころ を こめずに えらびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/2-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/2-3.mp4" },
             
             // セクション3: おそなえと かみさまのこたえ
-            { id: "3-1", is_video: false, text: "ふたりは、それぞれ えらんだ プレゼントを おいて、かみさまに おいのり を しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-1.jpeg" },
-            { id: "3-2", is_video: true, text: "かみさまは、アベルの 「ありがとう」の こころ が こもった プレゼントを みて、とても よろこびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/3-2.mp4" },
-            { id: "3-3", is_video: false, text: "かみさまは、ほんとうは カインの プレゼントも よろこんで うけとりたいと おもっていました。<br>でも、カインの こころ に ありがとうの きもち が なかったので、うけとる ことが できませんでした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-3.jpeg" },
-            { id: "3-4", is_video: true, text: "それを みた カインは「どうして アベル ばっかり ほめるんだ！ずるい！」と、した を むいて ひどく おこって しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/3-4.mp4" },
+            { id: "3-1", is_video: false, transition: "page-turn", text: "ふたりは、それぞれ えらんだ プレゼントを おいて、かみさまに おいのり を しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-1.jpeg" },
+            { id: "3-2", is_video: true, transition: "light-bloom", text: "かみさまは、アベルの 「ありがとう」の こころ が こもった プレゼントを みて、とても よろこびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/3-2.mp4" },
+            { id: "3-3", is_video: false, transition: "crossfade", text: "かみさまは、ほんとうは カインの プレゼントも よろこんで うけとりたいと おもっていました。<br>でも、カインの こころ に ありがとうの きもち が なかったので、うけとる ことが できませんでした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-3.jpeg" },
+            { id: "3-4", is_video: true, transition: "dark-fade", text: "それを みた カインは「どうして アベル ばっかり ほめるんだ！ずるい！」と、した を むいて ひどく おこって しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/3-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/3-4.mp4" },
             
             // セクション4: かみさまのおしえと かなしいできごと
-            { id: "4-1", is_video: false, text: "かみさまは、やさしく いいました。<br>「カイン、どうして おこっているの？ ただしい こころ を もてば、かお を あげられる はずだよ。わるい こころ に まけては いけないよ。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-1.jpeg" },
-            { id: "4-2", is_video: true, text: "でも、カインは かみさまの ことば を ききません。<br>カインの こころ は「アベルなんて いなくなればいいのに」という きもち で いっぱい に なって しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/4-2.mp4" },
-            { id: "4-3", is_video: false, text: "カインは「アベル、のはら へ いこう」と おとうと を さそいだしました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-3.jpeg" },
-            { id: "4-4", is_video: true, text: "そして、だれも いない のはら で、アベルを はげしく ぶって しまったのです。<br>アベルは たおれて、うごかなく なって しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/4-4.mp4" },
+            { id: "4-1", is_video: false, transition: "zoom-dissolve", text: "かみさまは、やさしく いいました。<br>「カイン、どうして おこっているの？ ただしい こころ を もてば、かお を あげられる はずだよ。わるい こころ に まけては いけないよ。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-1.jpeg" },
+            { id: "4-2", is_video: true, transition: "dark-fade", text: "でも、カインは かみさまの ことば を ききません。<br>カインの こころ は「アベルなんて いなくなればいいのに」という きもち で いっぱい に なって しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/4-2.mp4" },
+            { id: "4-3", is_video: false, transition: "soft-wipe", text: "カインは「アベル、のはら へ いこう」と おとうと を さそいだしました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-3.jpeg" },
+            { id: "4-4", is_video: true, transition: "dark-fade", text: "そして、だれも いない のはら で、アベルを はげしく ぶって しまったのです。<br>アベルは たおれて、うごかなく なって しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/4-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/4-4.mp4" },
             
             // セクション5: かみさまのといかけ
-            { id: "5-1", is_video: true, text: "かみさまが「カイン、おとうとの アベルは どこに いるの？」と ききました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/5-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/5-1.mp4" },
-            { id: "5-2", is_video: false, text: "カインは「わかりません」と、うそ を ついて しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/5-2.jpeg" },
-            { id: "5-3", is_video: true, text: "かみさまは、とっても かなしそうに いいました。<br>「なんという ことを したのです。あなたの した わるい ことは、ぜんぶ わかっています。もう ここには いられません。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/5-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/5-3.mp4" },
+            { id: "5-1", is_video: true, transition: "page-turn", text: "かみさまが「カイン、おとうとの アベルは どこに いるの？」と ききました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/5-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/5-1.mp4" },
+            { id: "5-2", is_video: false, transition: "crossfade", text: "カインは「わかりません」と、うそ を ついて しまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/5-2.jpeg" },
+            { id: "5-3", is_video: true, transition: "dark-fade", text: "かみさまは、とっても かなしそうに いいました。<br>「なんという ことを したのです。あなたの した わるい ことは、ぜんぶ わかっています。もう ここには いられません。」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/5-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/5-3.mp4" },
             
             // セクション6: たびだちと かみさまのあい
-            { id: "6-1", is_video: true, text: "カインは、かぞく から はなれて、とおく へ いく ことに なりました。<br>おにわ の そとは、チクチクする くさ が あったり、ごはん を つくるのも とっても たいへん でした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/6-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/6-1.mp4" },
-            { id: "6-2", is_video: false, text: "とおくへ いく カインに、かみさまは『かみさまが まもっている と わかる とくべつ な マーク』を つけて くれました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/6-2.jpeg" },
-            { id: "6-3", is_video: true, text: "わるい ことを してしまった カインの ことも、かみさまは ほんとうは ずっと あいして、まもって くれていたの です。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/6-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/6-3.mp4" }
+            { id: "6-1", is_video: true, transition: "page-turn", text: "カインは、かぞく から はなれて、とおく へ いく ことに なりました。<br>おにわ の そとは、チクチクする くさ が あったり、ごはん を つくるのも とっても たいへん でした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/6-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/6-1.mp4" },
+            { id: "6-2", is_video: false, transition: "light-bloom", text: "とおくへ いく カインに、かみさまは『かみさまが まもっている と わかる とくべつ な マーク』を つけて くれました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/6-2.jpeg" },
+            { id: "6-3", is_video: true, transition: "zoom-dissolve", text: "わるい ことを してしまった カインの ことも、かみさまは ほんとうは ずっと あいして、まもって くれていたの です。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/images/6-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/cain_and_abel/videos/6-3.mp4" }
         ]
     },
     {
@@ -183,42 +183,42 @@ const books = [
         title: "バベルの塔",
         cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cover_0-1.jpeg",
         scenes: [
-            { id: "0-1", is_video: false, text: "バベルの とう", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cover_0-1.jpeg" },
+            { id: "0-1", is_video: false, transition: "crossfade", text: "バベルの とう", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cover_0-1.jpeg" },
 
             // セクション1: みんな おなじ ことば
-            { id: "1-1", is_video: true, text: "ノアの はこぶねの おはなし から、ながい じかんが たちました。<br>ひろい せかい には、たくさんの ひとたちが くらして いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_1-1.mp4" },
-            { id: "1-2", is_video: false, text: "そのころ、せかいじゅうの ひとは みんな、おなじ ことばを はなして いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-2.jpeg" },
-            { id: "1-3", is_video: true, text: "「おはよう！」「きょうも いい おてんきだね！」<br>だれとでも すぐに おはなしが できて、とっても べんりでした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_1-3.mp4" },
-            { id: "1-4", is_video: false, text: "ひとびとは ひろい のはらに あつまって、おおきな まちを つくることに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-4.jpeg" },
+            { id: "1-1", is_video: true, transition: "page-turn", text: "ノアの はこぶねの おはなし から、ながい じかんが たちました。<br>ひろい せかい には、たくさんの ひとたちが くらして いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_1-1.mp4" },
+            { id: "1-2", is_video: false, transition: "crossfade", text: "そのころ、せかいじゅうの ひとは みんな、おなじ ことばを はなして いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-2.jpeg" },
+            { id: "1-3", is_video: true, transition: "zoom-dissolve", text: "「おはよう！」「きょうも いい おてんきだね！」<br>だれとでも すぐに おはなしが できて、とっても べんりでした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_1-3.mp4" },
+            { id: "1-4", is_video: false, transition: "iris-open", text: "ひとびとは ひろい のはらに あつまって、おおきな まちを つくることに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-4.jpeg" },
 
             // セクション2: そらまで とどく とうを つくろう！
-            { id: "2-1", is_video: false, text: "あるひ、まちの ひとたちが こんな ことを かんがえました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-1.jpeg" },
-            { id: "2-2", is_video: true, text: "「みんなで、おそらまで とどく くらい たかーい とうを つくろう！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_2-2.mp4" },
-            { id: "2-3", is_video: false, text: "「そうすれば、わたしたちの なまえが ゆうめいに なって、だれとも ばらばらに ならずに ここに ずっと いられるぞ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-3.jpeg" },
-            { id: "2-4", is_video: false, text: "「かみさまの ことを おもいださなくても、じぶんたちだけで なんでも できるさ！」<br>ひとびとの こころは、すこしずつ いばった きもちに なってしまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-4.jpeg" },
+            { id: "2-1", is_video: false, transition: "page-turn", text: "あるひ、まちの ひとたちが こんな ことを かんがえました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-1.jpeg" },
+            { id: "2-2", is_video: true, transition: "soft-wipe", text: "「みんなで、おそらまで とどく くらい たかーい とうを つくろう！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_2-2.mp4" },
+            { id: "2-3", is_video: false, transition: "crossfade", text: "「そうすれば、わたしたちの なまえが ゆうめいに なって、だれとも ばらばらに ならずに ここに ずっと いられるぞ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-3.jpeg" },
+            { id: "2-4", is_video: false, transition: "dark-fade", text: "「かみさまの ことを おもいださなくても、じぶんたちだけで なんでも できるさ！」<br>ひとびとの こころは、すこしずつ いばった きもちに なってしまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-4.jpeg" },
 
             // セクション3: レンガを やいて、ぐんぐん たかく
-            { id: "3-1", is_video: true, text: "ペタペタ、ギューッ！<br>つちを こねて ひで やいて、じょうぶな レンガを たくさん つくりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_3-1.mp4" },
-            { id: "3-2", is_video: false, text: "「もっと たかく！ もっと おおきく！」<br>みんな むちゅうに なって、レンガを つみあげます。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-2.jpeg" },
-            { id: "3-3", is_video: true, text: "よいしょ、よいしょ。<br>とうは ぐんぐん のびて、そらを めざして どんどん たかく なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_3-3.mp4" },
-            { id: "3-4", is_video: false, text: "「すごいだろう！ わたしたちの ちからなら、なんでも できるぞ！」<br>みんな おおよろこびで、かみさまの ことを すっかり わすれて いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-4.jpeg" },
+            { id: "3-1", is_video: true, transition: "page-turn", text: "ペタペタ、ギューッ！<br>つちを こねて ひで やいて、じょうぶな レンガを たくさん つくりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_3-1.mp4" },
+            { id: "3-2", is_video: false, transition: "soft-wipe", text: "「もっと たかく！ もっと おおきく！」<br>みんな むちゅうに なって、レンガを つみあげます。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-2.jpeg" },
+            { id: "3-3", is_video: true, transition: "soft-wipe", text: "よいしょ、よいしょ。<br>とうは ぐんぐん のびて、そらを めざして どんどん たかく なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_3-3.mp4" },
+            { id: "3-4", is_video: false, transition: "crossfade", text: "「すごいだろう！ わたしたちの ちからなら、なんでも できるぞ！」<br>みんな おおよろこびで、かみさまの ことを すっかり わすれて いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-4.jpeg" },
 
             // セクション4: かみさまが みに きました
-            { id: "4-1", is_video: true, text: "かみさまは、ひとびとが つくっている まちと とうを みに、おそらから おりてきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_4-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_4-1.mp4" },
-            { id: "4-2", is_video: false, text: "「ああ、みんな じぶんたちだけで えらく なろうと しているんだね。<br>ほんとうは おなじ ことばのまま、ひろい せかいじゅうに ひろがって くらして ほしいのに……」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_4-2.jpeg" },
-            { id: "4-3", is_video: true, text: "かみさまは、ひとびとが まちがった ほうへ いかないように、しかたなく みんなの ことばを ばらばらに かえることに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_4-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_4-3.mp4" },
+            { id: "4-1", is_video: true, transition: "light-bloom", text: "かみさまは、ひとびとが つくっている まちと とうを みに、おそらから おりてきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_4-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_4-1.mp4" },
+            { id: "4-2", is_video: false, transition: "zoom-dissolve", text: "「ああ、みんな じぶんたちだけで えらく なろうと しているんだね。<br>ほんとうは おなじ ことばのまま、ひろい せかいじゅうに ひろがって くらして ほしいのに……」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_4-2.jpeg" },
+            { id: "4-3", is_video: true, transition: "dark-fade", text: "かみさまは、ひとびとが まちがった ほうへ いかないように、しかたなく みんなの ことばを ばらばらに かえることに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_4-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_4-3.mp4" },
 
             // セクション5: あれれ？ ことばが つうじない！
-            { id: "5-1", is_video: true, text: "つぎの ひ、みんなが とうを つくろうと すると、ふしぎな ことが おきました！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_5-1.mp4" },
-            { id: "5-2", is_video: false, text: "「レンガを とって！」と いったのに、となりの ひとは ぽかーん。<br>「あれれ？ なにを いっているのか わからないよ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-2.jpeg" },
-            { id: "5-3", is_video: true, text: "「みずを ちょうだい！」「えっ、なにを いってるの？」<br>みんな あわてて キョロキョロ します。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_5-3.mp4" },
-            { id: "5-4", is_video: false, text: "ことばが つうじなく なって、まちと とうづくりは そこで おしまいに なりました。<br>ことばが ばらばらに なった ばしょ なので、「バベルの とう」と よばれるように なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-4.jpeg" },
+            { id: "5-1", is_video: true, transition: "page-turn", text: "つぎの ひ、みんなが とうを つくろうと すると、ふしぎな ことが おきました！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_5-1.mp4" },
+            { id: "5-2", is_video: false, transition: "crossfade", text: "「レンガを とって！」と いったのに、となりの ひとは ぽかーん。<br>「あれれ？ なにを いっているのか わからないよ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-2.jpeg" },
+            { id: "5-3", is_video: true, transition: "soft-wipe", text: "「みずを ちょうだい！」「えっ、なにを いってるの？」<br>みんな あわてて キョロキョロ します。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_5-3.mp4" },
+            { id: "5-4", is_video: false, transition: "dark-fade", text: "ことばが つうじなく なって、まちと とうづくりは そこで おしまいに なりました。<br>ことばが ばらばらに なった ばしょ なので、「バベルの とう」と よばれるように なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-4.jpeg" },
 
             // セクション6: せかいじゅうへ しゅっぱつ
-            { id: "6-1", is_video: false, text: "おなじ ことばが つうじる かぞくや なかまたち が、ぎゅっと あつまりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-1.jpeg" },
-            { id: "6-2", is_video: true, text: "ひとびとは とちゅうの とうを さみしそうに ふりかえりながら、それぞれの ばしょへ わかれて いきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_6-2.mp4" },
-            { id: "6-3", is_video: false, text: "こうして ひとびとは、いろいろな ことばに わかれて、ひろい せかいじゅうに ひろがり、たくさんの まちを つくりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-3.jpeg" },
-            { id: "6-4", is_video: true, text: "どんなに とおくへ はなれても、どんな ことばを はなしていても、<br>かみさまの あたたかい ひかりは、せかいじゅうの みんなを ずっと やさしく みまもって います。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-4.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_6-4.mp4" }
+            { id: "6-1", is_video: false, transition: "page-turn", text: "おなじ ことばが つうじる かぞくや なかまたち が、ぎゅっと あつまりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-1.jpeg" },
+            { id: "6-2", is_video: true, transition: "soft-wipe", text: "ひとびとは とちゅうの とうを さみしそうに ふりかえりながら、それぞれの ばしょへ わかれて いきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_6-2.mp4" },
+            { id: "6-3", is_video: false, transition: "iris-open", text: "こうして ひとびとは、いろいろな ことばに わかれて、ひろい せかいじゅうに ひろがり、たくさんの まちを つくりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-3.jpeg" },
+            { id: "6-4", is_video: true, transition: "light-bloom", text: "どんなに とおくへ はなれても、どんな ことばを はなしていても、<br>かみさまの あたたかい ひかりは、せかいじゅうの みんなを ずっと やさしく みまもって います。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-4.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_6-4.mp4" }
         ]
     },
     {
@@ -1744,7 +1744,16 @@ function fadeOutVeilSmoothly() {
     transitionVeilEl.style.opacity = '0';
 }
 
-function resolveTransitionType(book, prevIndex, nextIndex) {
+const TRANSITION_LIGHT_RE = /(ひかり|光|ぴかーっ|にじ|虹|おひさま|太陽|あさひ|朝日|きらきら|キラキラ|かがやき|輝|てんし|天使|きせき|奇跡|ふっかつ|復活|ほし(?!い|が|く|かっ)|おほし|星|あかるく|明る|てらし|ほのお|炎|せいれい|聖霊|しゅくふく|祝福|おうごん|てんに.*のぼ|天に)/;
+const TRANSITION_LIGHT_TRIUMPH_RE = /(ぴかーっ|あかるく|にじ|虹|ふっかつ|復活|せいれい|聖霊|おうごん|かがやき|輝)/;
+const TRANSITION_DARK_RE = /(かなし|悲|なき|泣|なみだ|涙|こわ|怖|おこっ|怒|わるい|悪|やぶっ|やぶら|やぶる|うそ|へび|たおれ|倒|けが|どろぼう|泥棒|おそ[いうわ]|襲|ろうや|牢|うら|売ら|さびし|寂|つら|くるし|苦|あらし|嵐|おおあめ|大雨|じゅうじか|十字架|しんで|死|くらく|暗|まっくら|やみ|闇|ばつ|罰|いじわる|ばか|にげ|逃|まよ|迷|たいへん|ドキッ|ぐんたい|おって|つかまえ|10この|ふぁらお|ファラオ|ぺこぺこ|しんぱい)/;
+const TRANSITION_OPEN_RE = /(あらわれ|現れ|みえた|見え|みつかり|見つけ|ひらき|開|われ|割|ひろい|広|ひろーい|ひろがり|広が|せかい|世界|はじまり|始ま|うまれ|生ま|たんじょう|誕生|おおぜい|大勢|たくさん.*あつま|ふしぎ|不思議|びっくり|おどろ|驚|めが.*さめ|みあげ|見上げ|そとへ|とびだし|やってき)/;
+const TRANSITION_MOVE_RE = /(あるき|歩|はこび|運|かけだし|走|はしり|とんで|飛|じゅんばん|順番|おさんぽ|散歩|でていく|出発|しゅっぱつ|たび|旅|のぼっ|登|すすみ|進|わたり|渡|さがし|探|つみあげ|積み|つくっ|作っ|こぎ|およぎ|かえり|帰|むかい|向か|はたらき|働|つれて|わかれて|せおって)/;
+const TRANSITION_WARM_RE = /(やさしく|優し|にっこり|笑顔|えがお|あんしん|安心|だいすき|大好|いのり|祈|かんしゃ|感謝|ありがとう|ぽかぽか|なでて|ぎゅっと|だきしめ|抱|みつめ|見つめ|こころ|心|あたたかい|温か|ほほえ|微笑|よろこ|喜|うれし|嬉|たすけ|助|てあて|手当|まもっ|守|あい|愛|おやくそく|約束|なかよく|仲良|ゆるし|許|だいじ|大切)/;
+const DRAMATIC_TRANSITIONS = new Set(['light-bloom', 'dark-fade', 'iris-open', 'page-turn']);
+const SUPPORTED_TRANSITIONS = new Set(['instant', 'reduced-fade', 'crossfade', 'page-turn', 'iris-open', 'soft-wipe', 'zoom-dissolve', 'dark-fade', 'light-bloom']);
+
+function classifySceneTransition(book, prevIndex, nextIndex) {
     if (!book || !book.scenes || nextIndex < 0 || nextIndex >= book.scenes.length) {
         return 'instant';
     }
@@ -1763,25 +1772,77 @@ function resolveTransitionType(book, prevIndex, nextIndex) {
     const nextPrefix = nextId.includes('-') ? nextId.split('-')[0] : '';
     const isChapterShift = Boolean(prevPrefix && nextPrefix && prevPrefix !== nextPrefix);
 
-    const lightRe = /(ひかり|かみさま|にじ|おひさま|きらきら|キラキラ|あかるく|うまれ|ありがとう|しあわせ|かがやき|てんし)/;
-    const darkRe = /(まっくら|やみ|あめ|あらし|かなし|こわ|なき|おこっ|わるい|へび|たおれ|たいへん|やぶっ|つみ|ドキッ)/;
-    const openRe = /(あらわれ|みえた|でかけ|やってき|ひろい|せかい|はじまり|そと)/;
-    const moveRe = /(あるき|はこび|かけだし|とんで|じゅんばん|おさんぽ|でていく|のぼっ|すすみ|はしり|たび)/;
-    const warmRe = /(やさしく|にっこり|あんしん|だいすき|いのり|かんしゃ|ぽかぽか|なでて|ぎゅっと|みつめ)/;
+    const isDark = TRANSITION_DARK_RE.test(text);
+    const isLight = TRANSITION_LIGHT_RE.test(text);
+    if (isDark && !TRANSITION_LIGHT_TRIUMPH_RE.test(text)) return 'dark-fade';
+    if (isLight) return 'light-bloom';
 
     if (isChapterShift) {
-        if (lightRe.test(text)) return 'light-bloom';
-        if (darkRe.test(text)) return 'dark-fade';
-        if (openRe.test(text)) return 'iris-open';
-        return 'page-turn';
+        return TRANSITION_OPEN_RE.test(text) ? 'iris-open' : 'page-turn';
     }
 
-    if (/(ひかり|ぴかーっ|にじ|かがやき|てんし)/.test(text)) return 'light-bloom';
-    if (/(まっくら|やみ|ドキッ|あらし|こわく|かなし)/.test(text)) return 'dark-fade';
-    if (openRe.test(text)) return 'iris-open';
-    if (moveRe.test(text)) return 'soft-wipe';
-    if (warmRe.test(text)) return 'zoom-dissolve';
+    if (TRANSITION_OPEN_RE.test(text)) return 'iris-open';
+    if (TRANSITION_MOVE_RE.test(text)) return 'soft-wipe';
+    if (TRANSITION_WARM_RE.test(text)) return 'zoom-dissolve';
+
+    const hasEndStub = Boolean(book.scenes.length >= 2 && String(book.scenes[book.scenes.length - 1].id || '').endsWith('-end'));
+    const lastStoryIndex = hasEndStub ? book.scenes.length - 2 : book.scenes.length - 1;
+    if (nextIndex === lastStoryIndex) {
+        return /(しあわせ|ありがとう|まもっ|おやくそく|よろこ|うれしい|あたたかい)/.test(text)
+            ? 'light-bloom'
+            : 'zoom-dissolve';
+    }
+
     return 'crossfade';
+}
+
+function resolveTransitionType(book, prevIndex, nextIndex) {
+    if (!book || !book.scenes || nextIndex < 0 || nextIndex >= book.scenes.length) {
+        return 'instant';
+    }
+    const nextScene = book.scenes[nextIndex];
+    if (nextScene.transition) return nextScene.transition;
+    if (prevIndex < 0 || prevIndex >= book.scenes.length) return 'instant';
+    if (nextIndex === 0) return prevIndex === 1 ? 'page-turn' : 'crossfade';
+
+    // 先頭から非再帰で辿り、単調（3連続crossfade・ドラマ演出の連発）を防ぐ
+    const recent = [];
+    for (let i = 1; i <= nextIndex; i++) {
+        const s = book.scenes[i];
+        if (s.transition) {
+            recent.push(s.transition);
+            continue;
+        }
+        let cur = classifySceneTransition(book, i - 1, i);
+        const text = String(s.text || '');
+        const warmOrDialogue = TRANSITION_WARM_RE.test(text) || /[「『]/.test(text);
+        const prev1 = recent.length >= 1 ? recent[recent.length - 1] : null;
+        const prev2 = recent.length >= 2 ? recent[recent.length - 2] : null;
+
+        if (DRAMATIC_TRANSITIONS.has(cur) && prev1 === cur) {
+            cur = warmOrDialogue ? 'zoom-dissolve' : 'crossfade';
+        }
+        if (cur === 'crossfade' && prev1 === 'crossfade' && prev2 === 'crossfade') {
+            cur = warmOrDialogue ? 'zoom-dissolve' : 'soft-wipe';
+        }
+        recent.push(cur);
+    }
+    return recent[recent.length - 1] || 'crossfade';
+}
+
+function isVideoMediaUrl(url) {
+    return Boolean(url && /\.mp4(\?|$)/i.test(url));
+}
+function getSceneVideoPath(scene) {
+    if (!scene) return '';
+    if (scene.videoPath) return scene.videoPath;
+    if (isVideoMediaUrl(scene.imagePath)) return scene.imagePath;
+    return '';
+}
+function getSceneImagePath(scene) {
+    if (!scene) return '';
+    if (scene.imagePath && !isVideoMediaUrl(scene.imagePath)) return scene.imagePath;
+    return '';
 }
 
 function checkImage(url) {
@@ -1801,30 +1862,34 @@ function preloadNextScene(index) {
     const nextIndex = index + 1;
     if (nextIndex >= currentBook.scenes.length) return;
     const nextScene = currentBook.scenes[nextIndex];
+    const nextImgUrl = getSceneImagePath(nextScene);
+    const nextVidUrl = getSceneVideoPath(nextScene);
 
     // 画像のプリロード
-    if (nextScene.imagePath && !preloadedImages.has(nextScene.imagePath)) {
+    if (nextImgUrl && !preloadedImages.has(nextImgUrl)) {
         const img = new Image();
-        img.onload = () => preloadedImages.set(nextScene.imagePath, true);
-        img.src = nextScene.imagePath;
+        img.onload = () => preloadedImages.set(nextImgUrl, true);
+        img.src = nextImgUrl;
     }
 
     // 動画のプリロード（fetch APIでバックグラウンドダウンロード）
-    if (nextScene.videoPath && !preloadedVideos.has(nextScene.videoPath)) {
+    if (nextVidUrl && !preloadedVideos.has(nextVidUrl)) {
         const link = document.createElement('link');
         link.rel = 'prefetch';
-        link.href = nextScene.videoPath;
+        link.href = nextVidUrl;
         link.as = 'video';
         document.head.appendChild(link);
-        preloadedVideos.set(nextScene.videoPath, true);
+        preloadedVideos.set(nextVidUrl, true);
     }
 }
 
 function prepareSlotMedia(slotIndex, scene) {
     cancelSlotPrepare(slotIndex);
     const { imgEl, vidEl } = slotParts[slotIndex];
+    const vidUrl = getSceneVideoPath(scene);
+    const imgUrl = getSceneImagePath(scene);
 
-    if (scene.videoPath) {
+    if (vidUrl) {
         if (imgEl && imgEl.classList) imgEl.classList.add('hidden');
         if (vidEl && vidEl.classList) vidEl.classList.remove('hidden');
 
@@ -1860,7 +1925,7 @@ function prepareSlotMedia(slotIndex, scene) {
             vidEl.playsInline = true;
             vidEl.addEventListener('canplay', finish);
             vidEl.addEventListener('error', finish);
-            vidEl.src = scene.videoPath;
+            vidEl.src = vidUrl;
             vidEl.play().catch(e => console.log("Video autoplay blocked", e));
             timeoutId = setTimeout(finish, 900);
         });
@@ -1874,13 +1939,13 @@ function prepareSlotMedia(slotIndex, scene) {
         slotCleanups[slotIndex] = () => {
             cancelled = true;
         };
-        checkImage(scene.imagePath).then((hasRealImage) => {
+        checkImage(imgUrl).then((hasRealImage) => {
             if (cancelled) {
                 resolve();
                 return;
             }
             slotCleanups[slotIndex] = null;
-            const bgUrl = hasRealImage ? scene.imagePath : scene.placeholderImage;
+            const bgUrl = hasRealImage ? imgUrl : scene.placeholderImage;
             if (imgEl && imgEl.style) {
                 imgEl.style.backgroundImage = bgUrl ? `url('${bgUrl}')` : 'none';
             }
@@ -1946,6 +2011,9 @@ async function renderScene(index, startFromEnd = false) {
 
     const direction = prevIndex >= 0 && index < prevIndex ? 'backward' : 'forward';
     let effect = resolveTransitionType(currentBook, prevIndex, index);
+    if (!SUPPORTED_TRANSITIONS.has(effect)) {
+        effect = 'crossfade';
+    }
     if (prefersReducedMotion() && effect !== 'instant') {
         effect = 'reduced-fade';
     }
