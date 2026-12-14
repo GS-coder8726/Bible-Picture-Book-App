@@ -297,17 +297,59 @@ body {
     to { opacity: 1; }
 }
 
-.scene-image {
+.scene-stage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+    background-color: #141118;
+}
+
+.scene-slot {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    z-index: 1;
+    overflow: hidden;
+    pointer-events: none;
+    will-change: opacity, transform, clip-path;
+}
+
+.transition-veil {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    opacity: 0;
+    pointer-events: none;
+    will-change: opacity;
+}
+
+.page-turn-shadow {
     position: absolute;
     top: 0;
+    bottom: 0;
     left: 0;
+    width: 56px;
+    z-index: 6;
+    opacity: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(20, 12, 6, 0.38) 0%, rgba(20, 12, 6, 0.12) 45%, rgba(255, 250, 240, 0.16) 75%, transparent 100%);
+    will-change: transform, opacity;
+}
+
+.scene-image {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     z-index: 1;
-    transition: background-image 0.5s ease-in-out;
     transform: scale(1.02);
 }
 
@@ -368,6 +410,162 @@ video.scene-image {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+/* ====== あたたかい絵本終了画面（「おしまい」） ====== */
+.the-end-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 8;
+    display: flex;
+    justify-content: center;
+    padding: 84px 20px 96px 20px;
+    overflow-y: auto;
+    background: linear-gradient(135deg, #2d231a 0%, #4b3826 50%, #2a2118 100%);
+}
+
+.the-end-overlay.hidden {
+    display: none !important;
+}
+
+.the-end-backdrop {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    filter: blur(14px) brightness(0.62) saturate(1.1);
+    transform: scale(1.08);
+    z-index: 0;
+}
+
+.the-end-scrim {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(255, 245, 224, 0.14) 0%, rgba(28, 20, 14, 0.72) 100%);
+    z-index: 1;
+}
+
+.the-end-card {
+    position: relative;
+    z-index: 2;
+    margin: auto;
+    width: min(440px, 100%);
+    padding: 36px 28px;
+    border-radius: 28px;
+    background: rgba(255, 250, 240, 0.94);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1.5px solid rgba(212, 163, 115, 0.48);
+    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.38);
+    text-align: center;
+    color: #3d2c1e;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .the-end-overlay:not(.hidden) .the-end-card {
+        animation: theEndCardIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+}
+
+@keyframes theEndCardIn {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.the-end-ornament {
+    font-size: 1.4rem;
+    color: #c9863a;
+    letter-spacing: 0.25em;
+    margin-bottom: 10px;
+}
+
+.the-end-title {
+    font-size: 2.35rem;
+    font-weight: 900;
+    color: #4a3525;
+    letter-spacing: 0.28em;
+    text-indent: 0.28em;
+    margin-bottom: 8px;
+}
+
+.the-end-book-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #7c5c3e;
+    margin-bottom: 10px;
+}
+
+.the-end-message {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #6b5340;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.the-end-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+}
+
+.the-end-btn {
+    min-height: 52px;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.the-end-btn:focus-visible {
+    outline: 3px solid #d9822b;
+    outline-offset: 2px;
+}
+
+.the-end-btn-primary {
+    background: linear-gradient(135deg, #b54f05 0%, #963f02 100%);
+    color: #ffffff;
+    box-shadow: 0 6px 18px rgba(150, 63, 2, 0.35);
+}
+
+.the-end-btn-primary:hover {
+    background: linear-gradient(135deg, #c45a0c 0%, #a54806 100%);
+    transform: translateY(-1px);
+}
+
+.the-end-btn-secondary {
+    background: rgba(255, 255, 255, 0.9);
+    color: #5c432d;
+    border: 1.5px solid rgba(180, 140, 100, 0.45);
+}
+
+.the-end-btn-secondary:hover {
+    background: #ffffff;
+    transform: translateY(-1px);
+}
+
+.the-end-btn:active {
+    transform: translateY(0);
+}
+
+#book-container.is-end-scene .glass-panel {
+    opacity: 0;
+    pointer-events: none;
 }
 
 .the-end-text {
@@ -604,11 +802,27 @@ video.scene-image {
         flex-direction: column;
         justify-content: flex-start;
     }
-    
-    .scene-image {
+
+    .scene-stage {
         position: relative;
         width: 100%;
         height: 45vh; /* 上部45%を映像エリアに */
+        flex-shrink: 0;
+        background-color: #000;
+    }
+
+    .scene-slot {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+    
+    .scene-image {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
         object-fit: contain; /* 見切れ防止 */
         background-size: contain;
         background-position: center bottom;
@@ -617,7 +831,7 @@ video.scene-image {
     }
 
     video.scene-image {
-        height: 45vh;
+        height: 100%;
         object-fit: contain;
         transform: none;
         background-color: #000;
@@ -682,6 +896,12 @@ video.scene-image {
 
 /* スマホ横画面（Landscape）向けのレイアウト（見切れ防止） */
 @media (max-height: 600px) and (orientation: landscape) {
+    .scene-stage {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+        background-color: #000;
+    }
     .scene-image {
         background-size: contain;
         background-color: #000;
@@ -710,6 +930,41 @@ video.scene-image {
     }
     .controls {
         bottom: 10px;
+    }
+    .the-end-overlay {
+        padding: 56px 16px 64px 16px;
+    }
+    .the-end-card {
+        width: min(540px, 100%);
+        padding: 16px 22px;
+        border-radius: 22px;
+    }
+    .the-end-ornament {
+        font-size: 1.1rem;
+        margin-bottom: 4px;
+    }
+    .the-end-title {
+        font-size: 1.75rem;
+        margin-bottom: 4px;
+    }
+    .the-end-book-title {
+        font-size: 0.92rem;
+        margin-bottom: 4px;
+    }
+    .the-end-message {
+        font-size: 0.85rem;
+        margin-bottom: 14px;
+    }
+    .the-end-actions {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .the-end-btn {
+        min-height: 44px;
+        padding: 8px 18px;
+        font-size: 0.92rem;
     }
 }
 

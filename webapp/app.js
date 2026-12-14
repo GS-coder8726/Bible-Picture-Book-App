@@ -131,48 +131,94 @@ const books = [
     },
     {
         id: "noahs_ark",
-        title: "ノアの箱舟",
-        cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B30%E2%88%921.jpeg",
+        title: "ノアの方舟",
+        cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cover_0-1.jpeg",
         scenes: [
-            { id: "0-1", is_video: true, text: "ノアのはこぶね", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B30%E2%88%921.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B30%E2%88%921.mp4" },
-            
-            // セクション1: かみさまとノア
-            { id: "1-1", is_video: true, text: "むかしむかし、ノアという おじいさんが いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%921.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%921.mp4" },
-            { id: "1-2", is_video: false, text: "ノアは とても やさしくて、かみさまが だいすきでした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%922.jpeg" },
-            { id: "1-3", is_video: false, text: "かみさまは、ノアに いいました。<br>「おおきな ふねを つくりなさい」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%922.jpeg" }, // 神様流用
-            { id: "1-4", is_video: false, text: "ノアは かみさまの おやくそくを まもって、ふねを つくりはじめました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%924.jpeg" },
-            
-            // セクション2: ふねをつくる
-            { id: "2-1", is_video: true, text: "トントン、カンカン。<br>ノアは ひとりで、いっしょうけんめい きを きります。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%921.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%921.mp4" },
-            { id: "2-2", is_video: false, text: "まちの ひとたちや かぞくに わらわれても、ノアは とても おおきな ふねを つくりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%922.jpeg" },
-            { id: "2-3", is_video: false, text: "とうとう、はこぶねが かんせいしました！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B32%E2%88%923.jpeg" },
-            
-            // セクション3: どうぶつたちがやってくる
-            { id: "3-1", is_video: false, text: "ふねが かんせいすると、ふしぎな ことが おきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%921.jpeg" },
-            { id: "3-2", is_video: true, text: "もりから たくさんの どうぶつたちが やってきました！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%922.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%922.mp4" },
-            { id: "3-3", is_video: true, text: "ゾウさん、ライオンさん、ウサギさん。<br>みんな、オスと メスが １ぴきずつ です。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%923.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%923.mp4" },
-            { id: "3-4", is_video: true, text: "チュンチュン、ことりたちも とんで きました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%924.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%924.mp4" },
-            { id: "3-5", is_video: false, text: "どうぶつたちは じゅんばんに、ふねの なかへ はいります。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B33%E2%88%925.jpeg" },
-            
-            // セクション4: おおあめ
-            { id: "4-1", is_video: false, text: "どうぶつたちが はいると、ポツリポツリと あめが ふってきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%921.jpeg" },
-            { id: "4-2", is_video: true, text: "あめは だんだん つよくなり、ザーザーふりに なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%922.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%922.mp4" },
-            { id: "4-3", is_video: false, text: "おおきな みずたまりが できて、うみの ようです。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%923.jpeg" },
-            { id: "4-4", is_video: true, text: "ふねは、チャプチャプと みずに うかびました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%924.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B34%E2%88%924.mp4" },
-            { id: "4-5", is_video: false, text: "かみさまが、ノアたちを まもって くれています。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B31%E2%88%922.jpeg" }, // 神様流用
-            
-            // セクション5: あめがやむ
-            { id: "5-1", is_video: true, text: "ずーっと ふっていた あめが、ようやく やみました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%921.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%921.mp4" },
-            { id: "5-2", is_video: false, text: "ノアは、しろい ハトを おそらに とばしました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%922.jpeg" },
-            { id: "5-3", is_video: true, text: "ハトは、オリーブの はっぱを くわえて もどってきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%923.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%923.mp4" },
-            { id: "5-4", is_video: false, text: "「やったあ！ じめんが みえたぞ！」<br>みんな おおよろこびです。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%924.jpeg" },
-            
-            // セクション6: にじのおやくそく
-            { id: "6-1", is_video: true, text: "ノアと どうぶつたちは、ふねから そとへ でました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%921.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%921.mp4" },
-            { id: "6-2", is_video: false, text: "おひさまが キラキラと、みんなを てらします。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%922.jpeg" },
-            { id: "6-3", is_video: true, text: "おそらに、とても おおきな なないろの にじが かかりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%923.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%923.mp4" },
-            { id: "6-4", is_video: false, text: "「これは、もう ずっと みんなを まもる という おやくそくだよ」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/adam_and_eve/images/%E3%82%B7%E3%83%BC%E3%83%B35%E2%88%921.jpeg" }, // 神様流用（虹関連の別の神様画像があればそちら、今回は5-1を使用）
-            { id: "6-5", is_video: false, text: "ノアたちは かみさまに「ありがとう」と いいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/%E3%82%B7%E3%83%BC%E3%83%B36%E2%88%925.jpeg" }
+            { id: "0-1", is_video: false, transition: "crossfade", text: "ノアのはこぶね", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cover_0-1.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+0-1" },
+
+            // セクション1: かみさまのおはなし
+            { id: "1-1", is_video: true, transition: "page-turn", text: "むかしむかし、ノアという おじいさんが いました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_1-1.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-1" },
+            { id: "1-2", is_video: false, transition: "zoom-dissolve", text: "ノアは とても やさしくて、かみさまが だいすきでした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_1-2.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-2" },
+            { id: "1-3", is_video: true, transition: "light-bloom", text: "あるひ、かみさまが ノアに いいました。<br>「やまのうえに、とても おおきな ふねを つくりなさい」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_1-3.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-3" },
+            { id: "1-4", is_video: false, transition: "crossfade", text: "ノアは「はい、かみさま」と こたえて、ふねをつくる じゅんびを はじめました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_1-4.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+1-4" },
+
+            // セクション2: ひとりぼっちの ふねづくり
+            { id: "2-1", is_video: true, transition: "page-turn", text: "トントン、カンカン。<br>ノアは ひとりで、おおきな きを きりはじめました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_2-1.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-1" },
+            { id: "2-2", is_video: false, transition: "dark-fade", text: "ところが、「そんなこと やめろ！」<br>まわりの ひとたちが いじわるをして、いしを なげてきます。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_2-2.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-2" },
+            { id: "2-3", is_video: true, transition: "crossfade", text: "それでも ノアは、あせを ふきながら、いっしょうけんめい はたらきました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_2-3.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-3" },
+            { id: "2-4", is_video: false, transition: "soft-wipe", text: "おひさまの ひも、かぜの ひも、ノアは やすまず きを はこびます。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_2-4.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+2-4" },
+
+            // セクション3: わらわれても、しんじる ノア
+            { id: "3-1", is_video: true, transition: "page-turn", text: "やがて ふねが だんだん おおきく なると、まちの ひとたちが やってきて、ゆびを さして わらいました。<br>「こんな やまのうえに ふねだって！ おかしいぞ！」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_3-1.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-1" },
+            { id: "3-2", is_video: false, transition: "crossfade", text: "「あめなんて、ふるわけないじゃないか！」<br>みんなが ノアを ばかにします。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_3-2.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-2" },
+            { id: "3-3", is_video: false, transition: "zoom-dissolve", text: "でも ノアは、おそらを みあげて ニッコリ わらいました。<br>「かみさまの おっしゃることは、ほんとうなんだよ」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_3-3.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-3" },
+            { id: "3-4", is_video: true, transition: "crossfade", text: "そうして ノアは かみさまを しんじて、きょうも トントン、くぎを うちつづけました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_3-4.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+3-4" },
+
+            // セクション4: できたぞ！ おおきな はこぶね
+            { id: "4-1", is_video: false, transition: "dark-fade", text: "ながい ながい じかんが すぎて……<br>とうとう、やまのうえに おおきな ふねが かんせいしました！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_4-1.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-1" },
+            { id: "4-2", is_video: true, transition: "light-bloom", text: "すると おそらから、あたたかい おうごんの ひかりが ふりそそぎ、かみさまの やさしい こえが きこえました。<br>「ノア、よく がんばったね」", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_4-2.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-2" },
+            { id: "4-3", is_video: false, transition: "zoom-dissolve", text: "ノアは「かみさま、ありがとうございます」と、こころから かんしゃしました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_4-3.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+4-3" },
+
+            // セクション5: どうぶつたちが やってきた
+            { id: "5-1", is_video: false, transition: "page-turn", text: "そのあと、ふしぎな ことが おきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_5-1.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-1" },
+            { id: "5-2", is_video: true, transition: "iris-open", text: "もりの おくから、たくさんの どうぶつたちが やってきたのです！", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_5-2.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-2" },
+            { id: "5-3", is_video: false, transition: "soft-wipe", text: "ゾウさん、ライオンさん、ウサギさん。<br>みんな、なかよく ２ひきずつ です。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_5-3.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-3" },
+            { id: "5-4", is_video: true, transition: "soft-wipe", text: "ノアが「さあ、おはいり」と よぶと、どうぶつたちは じゅんばんに ふねの なかへ はいりました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_5-4.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+5-4" },
+
+            // セクション6: おおあめと まもられる ふね
+            { id: "6-1", is_video: false, transition: "light-bloom", text: "みんなが はいると、かみさまが ふねの おおきな とびらを しっかりと しめてくださいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_6-1.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-1" },
+            { id: "6-2", is_video: true, transition: "dark-fade", text: "すると、ポツリポツリ……ザーザー！<br>とても おおきな あめが ふってきました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_6-2.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-2" },
+            { id: "6-3", is_video: true, transition: "crossfade", text: "みずが どんどん ふえて、うみの ようになっても、ふねは チャプチャプと うかびました。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_6-3.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-3" },
+            { id: "6-4", is_video: false, transition: "zoom-dissolve", text: "でも、ふねの なかの ノアも どうぶつたちも、かみさまに まもられて あんしんでした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_6-4.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+6-4" },
+
+            // セクション7: にじの おやくそく
+            { id: "7-1", is_video: false, transition: "light-bloom", text: "ずーっと ふっていた あめが、ようやく やみました。<br>おひさまの ひかりが、きらきらと さしこみます。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_7-1.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+7-1" },
+            { id: "7-2", is_video: true, transition: "zoom-dissolve", text: "あるひ、ノアが とばした しろい ハトが、オリーブの みどりの はっぱを くわえて もどってきました！", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_7-2.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+7-2" },
+            { id: "7-3", is_video: false, transition: "iris-open", text: "やがて みずが ひいて、じめんが あらわれました！<br>「ありがとう！」ノアと どうぶつたちは、うれしそうに そとへ でました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/images/cut_7-3.jpeg", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+7-3" },
+            { id: "7-4", is_video: true, transition: "light-bloom", text: "すると おそらに、とても おおきな なないろの にじが かかりました。<br>かみさまが やさしく ほほえみます。「もう だいじょうぶ。ずっと みんなを まもるよ」<br>ノアと どうぶつたちは にじを みあげて、「かみさま、ありがとう！」と こころから かんしゃしました。<br>にじを みるたび、かみさまの やさしい おやくそくを おもいだしてね。", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/noahs_ark/videos/cut_7-4.mp4", placeholderImage: "https://placehold.co/1280x720/F7E8C3/4A4036?text=Scene+7-4" }
+        ]
+    },
+    {
+        id: "tower_of_babel",
+        title: "バベルの塔",
+        cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cover_0-1.jpeg",
+        scenes: [
+            { id: "0-1", is_video: false, text: "バベルの とう", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cover_0-1.jpeg" },
+
+            // セクション1: みんな おなじ ことば
+            { id: "1-1", is_video: true, text: "ノアの はこぶねの おはなし から、ながい じかんが たちました。<br>ひろい せかい には、たくさんの ひとたちが くらして いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_1-1.mp4" },
+            { id: "1-2", is_video: false, text: "そのころ、せかいじゅうの ひとは みんな、おなじ ことばを はなして いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-2.jpeg" },
+            { id: "1-3", is_video: true, text: "「おはよう！」「きょうも いい おてんきだね！」<br>だれとでも すぐに おはなしが できて、とっても べんりでした。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_1-3.mp4" },
+            { id: "1-4", is_video: false, text: "ひとびとは ひろい のはらに あつまって、おおきな まちを つくることに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_1-4.jpeg" },
+
+            // セクション2: そらまで とどく とうを つくろう！
+            { id: "2-1", is_video: false, text: "あるひ、まちの ひとたちが こんな ことを かんがえました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-1.jpeg" },
+            { id: "2-2", is_video: true, text: "「みんなで、おそらまで とどく くらい たかーい とうを つくろう！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_2-2.mp4" },
+            { id: "2-3", is_video: false, text: "「そうすれば、わたしたちの なまえが ゆうめいに なって、だれとも ばらばらに ならずに ここに ずっと いられるぞ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-3.jpeg" },
+            { id: "2-4", is_video: false, text: "「かみさまの ことを おもいださなくても、じぶんたちだけで なんでも できるさ！」<br>ひとびとの こころは、すこしずつ いばった きもちに なってしまいました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_2-4.jpeg" },
+
+            // セクション3: レンガを やいて、ぐんぐん たかく
+            { id: "3-1", is_video: true, text: "ペタペタ、ギューッ！<br>つちを こねて ひで やいて、じょうぶな レンガを たくさん つくりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_3-1.mp4" },
+            { id: "3-2", is_video: false, text: "「もっと たかく！ もっと おおきく！」<br>みんな むちゅうに なって、レンガを つみあげます。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-2.jpeg" },
+            { id: "3-3", is_video: true, text: "よいしょ、よいしょ。<br>とうは ぐんぐん のびて、そらを めざして どんどん たかく なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_3-3.mp4" },
+            { id: "3-4", is_video: false, text: "「すごいだろう！ わたしたちの ちからなら、なんでも できるぞ！」<br>みんな おおよろこびで、かみさまの ことを すっかり わすれて いました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_3-4.jpeg" },
+
+            // セクション4: かみさまが みに きました
+            { id: "4-1", is_video: true, text: "かみさまは、ひとびとが つくっている まちと とうを みに、おそらから おりてきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_4-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_4-1.mp4" },
+            { id: "4-2", is_video: false, text: "「ああ、みんな じぶんたちだけで えらく なろうと しているんだね。<br>ほんとうは おなじ ことばのまま、ひろい せかいじゅうに ひろがって くらして ほしいのに……」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_4-2.jpeg" },
+            { id: "4-3", is_video: true, text: "かみさまは、ひとびとが まちがった ほうへ いかないように、しかたなく みんなの ことばを ばらばらに かえることに しました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_4-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_4-3.mp4" },
+
+            // セクション5: あれれ？ ことばが つうじない！
+            { id: "5-1", is_video: true, text: "つぎの ひ、みんなが とうを つくろうと すると、ふしぎな ことが おきました！", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-1.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_5-1.mp4" },
+            { id: "5-2", is_video: false, text: "「レンガを とって！」と いったのに、となりの ひとは ぽかーん。<br>「あれれ？ なにを いっているのか わからないよ！」", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-2.jpeg" },
+            { id: "5-3", is_video: true, text: "「みずを ちょうだい！」「えっ、なにを いってるの？」<br>みんな あわてて キョロキョロ します。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-3.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_5-3.mp4" },
+            { id: "5-4", is_video: false, text: "ことばが つうじなく なって、まちと とうづくりは そこで おしまいに なりました。<br>ことばが ばらばらに なった ばしょ なので、「バベルの とう」と よばれるように なりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_5-4.jpeg" },
+
+            // セクション6: せかいじゅうへ しゅっぱつ
+            { id: "6-1", is_video: false, text: "おなじ ことばが つうじる かぞくや なかまたち が、ぎゅっと あつまりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-1.jpeg" },
+            { id: "6-2", is_video: true, text: "ひとびとは とちゅうの とうを さみしそうに ふりかえりながら、それぞれの ばしょへ わかれて いきました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-2.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_6-2.mp4" },
+            { id: "6-3", is_video: false, text: "こうして ひとびとは、いろいろな ことばに わかれて、ひろい せかいじゅうに ひろがり、たくさんの まちを つくりました。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-3.jpeg" },
+            { id: "6-4", is_video: true, text: "どんなに とおくへ はなれても、どんな ことばを はなしていても、<br>かみさまの あたたかい ひかりは、せかいじゅうの みんなを ずっと やさしく みまもって います。", imagePath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/images/cut_6-4.jpeg", videoPath: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/tower_of_babel/videos/cut_6-4.mp4" }
         ]
     },
     {
@@ -1126,6 +1172,12 @@ const books = [
         ]
     },
     {
+        id: "jonahs_story",
+        title: "ヨナの話",
+        cover: "https://placehold.co/1280x720/D7ECFA/2C4A5E?text=Jonah",
+        scenes: []
+    },
+    {
         id: "birth_of_jesus",
         title: "イエス様の誕生",
         cover: "https://pub-9d4682437ab9432099b49a1bcbb44fb2.r2.dev/birth_of_jesus/images/%E3%82%B7%E3%83%BC%E3%83%B30-1.jpeg",
@@ -1433,9 +1485,9 @@ books.forEach(book => {
         book.scenes.push({
             id: book.id + "-end",
             text: "",
-            imagePath: "https://placehold.co/1280x720/1a1a1a/1a1a1a",
-            videoPath: "", 
-            placeholderImage: "https://placehold.co/1280x720/1a1a1a/1a1a1a"
+            imagePath: book.cover || "",
+            videoPath: "",
+            placeholderImage: ""
         });
     }
 });
@@ -1464,9 +1516,71 @@ const controlsEl = document.querySelector('.controls');
 const progressContainerEl = document.querySelector('.progress-bar-container');
 const bookContainerEl = document.getElementById('book-container');
 
+// 二重ステージと切り替え演出用DOMの取得（テストハーネス向けフォールバック付き）
+let sceneStageEl = document.getElementById('scene-stage');
+let slotAEl = document.getElementById('slot-a');
+let slotBEl = document.getElementById('slot-b');
+let transitionVeilEl = document.getElementById('transition-veil');
+let pageShadowEl = document.getElementById('page-turn-shadow');
+
+if (!sceneStageEl) {
+    sceneStageEl = document.createElement('div');
+    sceneStageEl.id = 'scene-stage';
+    sceneStageEl.className = 'scene-stage';
+
+    slotAEl = document.createElement('div');
+    slotAEl.id = 'slot-a';
+    slotAEl.className = 'scene-slot';
+    if (sceneImageEl) slotAEl.appendChild(sceneImageEl);
+    if (sceneVideoEl) slotAEl.appendChild(sceneVideoEl);
+
+    slotBEl = document.createElement('div');
+    slotBEl.id = 'slot-b';
+    slotBEl.className = 'scene-slot';
+    const bImg = document.createElement('div');
+    bImg.className = 'scene-image';
+    const bVid = document.createElement('video');
+    bVid.className = 'scene-image hidden';
+    bVid.autoplay = true;
+    bVid.loop = true;
+    bVid.playsInline = true;
+    slotBEl.appendChild(bImg);
+    slotBEl.appendChild(bVid);
+
+    transitionVeilEl = document.createElement('div');
+    transitionVeilEl.id = 'transition-veil';
+    transitionVeilEl.className = 'transition-veil';
+
+    pageShadowEl = document.createElement('div');
+    pageShadowEl.id = 'page-turn-shadow';
+    pageShadowEl.className = 'page-turn-shadow';
+
+    sceneStageEl.appendChild(slotAEl);
+    sceneStageEl.appendChild(slotBEl);
+    sceneStageEl.appendChild(transitionVeilEl);
+    sceneStageEl.appendChild(pageShadowEl);
+    bookContainerEl.insertBefore(sceneStageEl, bookContainerEl.firstChild);
+}
+
+const slotParts = [slotAEl, slotBEl].map((slot, idx) => {
+    const imgEl = idx === 0 && sceneImageEl
+        ? sceneImageEl
+        : (slot.querySelector ? slot.querySelector('div.scene-image') : null) || document.createElement('div');
+    const vidEl = idx === 0 && sceneVideoEl
+        ? sceneVideoEl
+        : (slot.querySelector ? slot.querySelector('video') : null) || document.createElement('video');
+    return { slot, imgEl, vidEl };
+});
+
 let isGlobalMuted = false;
 let currentSentenceIndex = 0;
 let currentSceneSentences = [];
+let settledSlotIndex = 0;
+let lastRenderedSceneIndex = -1;
+let transitionToken = 0;
+let pendingTransitionTimers = [];
+let slotCleanups = [null, null];
+let loadingDelayTimer = null;
 
 // プリロード用キャッシュ
 const preloadedImages = new Map();
@@ -1479,11 +1593,195 @@ loadingOverlay.innerHTML = '<div class="loading-spinner"><div class="spinner-dot
 loadingOverlay.style.display = 'none';
 bookContainerEl.appendChild(loadingOverlay);
 
+// あたたかい絵本終了画面（「おしまい」）オーバーレイを作成
+const theEndOverlay = document.createElement('div');
+theEndOverlay.id = 'the-end-overlay';
+theEndOverlay.className = 'the-end-overlay hidden';
+theEndOverlay.innerHTML = `
+    <div class="the-end-backdrop" aria-hidden="true"></div>
+    <div class="the-end-scrim" aria-hidden="true"></div>
+    <div class="the-end-card" role="region" aria-label="おはなしのおわり">
+        <div class="the-end-ornament" aria-hidden="true">✦ 📖 ✦</div>
+        <h2 class="the-end-title">おしまい</h2>
+        <p class="the-end-book-title"></p>
+        <p class="the-end-message">おわりまで よんでくれて ありがとう</p>
+        <div class="the-end-actions">
+            <button type="button" id="end-replay-btn" class="the-end-btn the-end-btn-primary">🔄 もういちど よむ</button>
+            <button type="button" id="end-bookshelf-btn" class="the-end-btn the-end-btn-secondary">📚 ほんだなへ もどる</button>
+        </div>
+    </div>
+`;
+bookContainerEl.appendChild(theEndOverlay);
+
+const theEndBackdropEl = theEndOverlay.querySelector('.the-end-backdrop');
+const theEndBookTitleEl = theEndOverlay.querySelector('.the-end-book-title');
+const endReplayBtn = theEndOverlay.querySelector('#end-replay-btn');
+const endBookshelfBtn = theEndOverlay.querySelector('#end-bookshelf-btn');
+
+endReplayBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    lastRenderedSceneIndex = -1;
+    renderScene(0);
+});
+
+endBookshelfBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    closeBook();
+});
+
 function showLoading() {
+    if (loadingDelayTimer !== null) {
+        clearTimeout(loadingDelayTimer);
+        loadingDelayTimer = null;
+    }
     loadingOverlay.style.display = 'flex';
 }
+function scheduleLoading() {
+    if (loadingDelayTimer !== null) {
+        clearTimeout(loadingDelayTimer);
+    }
+    loadingDelayTimer = setTimeout(() => {
+        loadingDelayTimer = null;
+        loadingOverlay.style.display = 'flex';
+    }, 250);
+}
 function hideLoading() {
+    if (loadingDelayTimer !== null) {
+        clearTimeout(loadingDelayTimer);
+        loadingDelayTimer = null;
+    }
     loadingOverlay.style.display = 'none';
+}
+
+function prefersReducedMotion() {
+    return !!(typeof window !== 'undefined' && typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+}
+
+function getComputedOpacity(el) {
+    if (!el) return 0;
+    if (typeof getComputedStyle === 'function') {
+        try {
+            return parseFloat(getComputedStyle(el).opacity) || 0;
+        } catch (e) {}
+    }
+    return parseFloat(el.style.opacity) || 0;
+}
+
+function clearPendingTransitionTimers() {
+    while (pendingTransitionTimers.length > 0) {
+        clearTimeout(pendingTransitionTimers.pop());
+    }
+}
+
+function scheduleTransitionTimer(fn, delay) {
+    const id = setTimeout(fn, delay);
+    pendingTransitionTimers.push(id);
+    return id;
+}
+
+function cancelSlotPrepare(slotIndex) {
+    if (typeof slotCleanups[slotIndex] === 'function') {
+        slotCleanups[slotIndex]();
+        slotCleanups[slotIndex] = null;
+    }
+}
+
+function stopSlotVideo(slotIndex) {
+    const part = slotParts[slotIndex];
+    if (!part || !part.vidEl) return;
+    const vidEl = part.vidEl;
+    vidEl.pause();
+    vidEl.classList.add('hidden');
+    if (typeof vidEl.removeAttribute === 'function') {
+        vidEl.removeAttribute('src');
+    } else {
+        vidEl.src = '';
+    }
+    if (typeof vidEl.load === 'function') {
+        try { vidEl.load(); } catch (e) {}
+    }
+}
+
+function resetSlotVisuals(slotIndex, opacity, zIndex) {
+    const part = slotParts[slotIndex];
+    if (!part || !part.slot) return;
+    const s = part.slot.style;
+    s.transition = 'none';
+    s.transform = 'none';
+    s.clipPath = 'none';
+    s.webkitClipPath = 'none';
+    s.opacity = String(opacity);
+    s.zIndex = String(zIndex);
+}
+
+function snapshotCurrentSlots() {
+    const keepIdx = settledSlotIndex;
+    const dropIdx = 1 - keepIdx;
+    cancelSlotPrepare(dropIdx);
+    resetSlotVisuals(keepIdx, 1, 2);
+    resetSlotVisuals(dropIdx, 0, 1);
+    stopSlotVideo(dropIdx);
+
+    if (pageShadowEl) {
+        pageShadowEl.style.transition = 'none';
+        pageShadowEl.style.opacity = '0';
+        pageShadowEl.style.transform = 'translateX(-60px)';
+    }
+}
+
+function fadeOutVeilSmoothly() {
+    if (!transitionVeilEl) return;
+    const currentOp = getComputedOpacity(transitionVeilEl);
+    if (currentOp <= 0.01) {
+        transitionVeilEl.style.transition = 'none';
+        transitionVeilEl.style.opacity = '0';
+        return;
+    }
+    transitionVeilEl.style.transition = 'none';
+    transitionVeilEl.style.opacity = String(currentOp);
+    void transitionVeilEl.offsetWidth;
+    transitionVeilEl.style.transition = 'opacity 180ms ease-out';
+    transitionVeilEl.style.opacity = '0';
+}
+
+function resolveTransitionType(book, prevIndex, nextIndex) {
+    if (!book || !book.scenes || nextIndex < 0 || nextIndex >= book.scenes.length) {
+        return 'instant';
+    }
+    const nextScene = book.scenes[nextIndex];
+    if (nextScene.transition) return nextScene.transition;
+    if (prevIndex < 0 || prevIndex >= book.scenes.length) return 'instant';
+
+    const prevScene = book.scenes[prevIndex];
+    const prevId = String(prevScene.id || '');
+    const nextId = String(nextScene.id || '');
+    const text = String(nextScene.text || '');
+
+    if (prevId === '0-1') return 'page-turn';
+
+    const prevPrefix = prevId.includes('-') ? prevId.split('-')[0] : '';
+    const nextPrefix = nextId.includes('-') ? nextId.split('-')[0] : '';
+    const isChapterShift = Boolean(prevPrefix && nextPrefix && prevPrefix !== nextPrefix);
+
+    const lightRe = /(ひかり|かみさま|にじ|おひさま|きらきら|キラキラ|あかるく|うまれ|ありがとう|しあわせ|かがやき|てんし)/;
+    const darkRe = /(まっくら|やみ|あめ|あらし|かなし|こわ|なき|おこっ|わるい|へび|たおれ|たいへん|やぶっ|つみ|ドキッ)/;
+    const openRe = /(あらわれ|みえた|でかけ|やってき|ひろい|せかい|はじまり|そと)/;
+    const moveRe = /(あるき|はこび|かけだし|とんで|じゅんばん|おさんぽ|でていく|のぼっ|すすみ|はしり|たび)/;
+    const warmRe = /(やさしく|にっこり|あんしん|だいすき|いのり|かんしゃ|ぽかぽか|なでて|ぎゅっと|みつめ)/;
+
+    if (isChapterShift) {
+        if (lightRe.test(text)) return 'light-bloom';
+        if (darkRe.test(text)) return 'dark-fade';
+        if (openRe.test(text)) return 'iris-open';
+        return 'page-turn';
+    }
+
+    if (/(ひかり|ぴかーっ|にじ|かがやき|てんし)/.test(text)) return 'light-bloom';
+    if (/(まっくら|やみ|ドキッ|あらし|こわく|かなし)/.test(text)) return 'dark-fade';
+    if (openRe.test(text)) return 'iris-open';
+    if (moveRe.test(text)) return 'soft-wipe';
+    if (warmRe.test(text)) return 'zoom-dissolve';
+    return 'crossfade';
 }
 
 function checkImage(url) {
@@ -1522,63 +1820,364 @@ function preloadNextScene(index) {
     }
 }
 
+function prepareSlotMedia(slotIndex, scene) {
+    cancelSlotPrepare(slotIndex);
+    const { imgEl, vidEl } = slotParts[slotIndex];
+
+    if (scene.videoPath) {
+        if (imgEl && imgEl.classList) imgEl.classList.add('hidden');
+        if (vidEl && vidEl.classList) vidEl.classList.remove('hidden');
+
+        return new Promise((resolve) => {
+            let settled = false;
+            let timeoutId = null;
+
+            const finish = () => {
+                if (settled) return;
+                settled = true;
+                if (timeoutId !== null) clearTimeout(timeoutId);
+                if (vidEl) {
+                    vidEl.removeEventListener('canplay', finish);
+                    vidEl.removeEventListener('error', finish);
+                }
+                slotCleanups[slotIndex] = null;
+                resolve();
+            };
+
+            slotCleanups[slotIndex] = () => {
+                if (settled) return;
+                settled = true;
+                if (timeoutId !== null) clearTimeout(timeoutId);
+                if (vidEl) {
+                    vidEl.removeEventListener('canplay', finish);
+                    vidEl.removeEventListener('error', finish);
+                }
+            };
+
+            vidEl.preload = 'auto';
+            vidEl.muted = isGlobalMuted;
+            vidEl.loop = true;
+            vidEl.playsInline = true;
+            vidEl.addEventListener('canplay', finish);
+            vidEl.addEventListener('error', finish);
+            vidEl.src = scene.videoPath;
+            vidEl.play().catch(e => console.log("Video autoplay blocked", e));
+            timeoutId = setTimeout(finish, 900);
+        });
+    }
+
+    stopSlotVideo(slotIndex);
+    if (imgEl && imgEl.classList) imgEl.classList.remove('hidden');
+
+    return new Promise((resolve) => {
+        let cancelled = false;
+        slotCleanups[slotIndex] = () => {
+            cancelled = true;
+        };
+        checkImage(scene.imagePath).then((hasRealImage) => {
+            if (cancelled) {
+                resolve();
+                return;
+            }
+            slotCleanups[slotIndex] = null;
+            const bgUrl = hasRealImage ? scene.imagePath : scene.placeholderImage;
+            if (imgEl && imgEl.style) {
+                imgEl.style.backgroundImage = bgUrl ? `url('${bgUrl}')` : 'none';
+            }
+            resolve();
+        });
+    });
+}
+
 async function renderScene(index, startFromEnd = false) {
     if (!currentBook || !currentBook.scenes || currentBook.scenes.length === 0) return;
-    
+
     const scenes = currentBook.scenes;
     if (index < 0 || index >= scenes.length) return;
-    
+
+    const prevIndex = lastRenderedSceneIndex;
+    lastRenderedSceneIndex = index;
     currentSceneIndex = index;
     const scene = scenes[index];
+    const isEndScene = scene.id.endsWith('-end');
+    const myToken = ++transitionToken;
+
+    clearPendingTransitionTimers();
+    cancelSlotPrepare(0);
+    cancelSlotPrepare(1);
+
+    bookContainerEl.classList.toggle('is-end-scene', isEndScene);
 
     currentSceneSentences = scene.text.split(/<br\s*\/?>/).map(s => s.trim()).filter(s => s.length > 0);
     currentSentenceIndex = startFromEnd ? Math.max(0, currentSceneSentences.length - 1) : 0;
 
-    renderCurrentSentence();
-
-    if (scene.videoPath) {
-        sceneImageEl.classList.add('hidden');
-        sceneVideoEl.classList.remove('hidden');
-
-        // ローディング表示
-        showLoading();
-        sceneVideoEl.preload = 'auto';
-        sceneVideoEl.src = scene.videoPath;
-        sceneVideoEl.muted = isGlobalMuted;
-
-        // 動画が再生可能になったらローディングを消す
-        const onCanPlay = () => {
-            hideLoading();
-            sceneVideoEl.removeEventListener('canplay', onCanPlay);
-        };
-        sceneVideoEl.addEventListener('canplay', onCanPlay);
-        sceneVideoEl.play().catch(e => console.log("Video autoplay blocked", e));
-
-        // 3秒経過してもロード完了しない場合はローディングを消す（フォールバック）
-        setTimeout(() => hideLoading(), 3000);
-    } else {
-        sceneVideoEl.classList.add('hidden');
-        sceneVideoEl.pause();
-        sceneImageEl.classList.remove('hidden');
-
-        // ローディング表示
-        showLoading();
-        const hasRealImage = await checkImage(scene.imagePath);
-        const bgUrl = hasRealImage ? scene.imagePath : scene.placeholderImage;
-        sceneImageEl.style.backgroundImage = `url('${bgUrl}')`;
+    if (isEndScene) {
+        snapshotCurrentSlots();
+        fadeOutVeilSmoothly();
+        stopSlotVideo(0);
+        stopSlotVideo(1);
         hideLoading();
+        clearUITimeout();
+
+        theEndBackdropEl.style.backgroundImage = currentBook.cover ? `url('${currentBook.cover}')` : 'none';
+        theEndBookTitleEl.textContent = `『${currentBook.title}』`;
+        theEndOverlay.classList.remove('hidden');
+
+        renderCurrentSentence();
+        progressEl.style.width = '100%';
+        prevBtn.disabled = scenes.length <= 1;
+        nextBtn.disabled = true;
+        return;
     }
+
+    theEndOverlay.classList.add('hidden');
+    renderCurrentSentence();
 
     const progressPercent = ((index + 1) / scenes.length) * 100;
     progressEl.style.width = `${progressPercent}%`;
 
     // 最初のシーンの最初の文ならprevを無効化
     prevBtn.disabled = index === 0 && currentSentenceIndex === 0;
-    // 最後のシーンの最後の文ならnextを無効化
-    nextBtn.disabled = index === scenes.length - 1 && currentSentenceIndex === currentSceneSentences.length - 1;
+    // 最後のシーンの最後の文または終了画面ならnextを無効化
+    nextBtn.disabled = isEndScene || (index === scenes.length - 1 && currentSentenceIndex >= currentSceneSentences.length - 1);
 
     // 次のシーンを先読み
     preloadNextScene(index);
+
+    const direction = prevIndex >= 0 && index < prevIndex ? 'backward' : 'forward';
+    let effect = resolveTransitionType(currentBook, prevIndex, index);
+    if (prefersReducedMotion() && effect !== 'instant') {
+        effect = 'reduced-fade';
+    }
+
+    // 直前のアクティブスロットを確定し、待機スロットに次メディアを読み込む
+    snapshotCurrentSlots();
+    const outgoingIndex = prevIndex < 0 ? 1 : settledSlotIndex;
+    const incomingIndex = prevIndex < 0 ? 0 : 1 - outgoingIndex;
+    const outgoingSlot = slotParts[outgoingIndex].slot;
+    const incomingSlot = slotParts[incomingIndex].slot;
+
+    scheduleLoading();
+
+    if (effect === 'dark-fade' || effect === 'light-bloom') {
+        const isLight = effect === 'light-bloom';
+        const fullOutMs = 260;
+        const inMs = isLight ? 420 : 380;
+        const peakOpacity = isLight ? 0.94 : 1;
+
+        const startOp = getComputedOpacity(transitionVeilEl);
+        const remainingRatio = Math.max(0.25, Math.abs(peakOpacity - startOp) / peakOpacity);
+        const outMs = Math.round(fullOutMs * remainingRatio);
+
+        transitionVeilEl.style.transition = 'none';
+        transitionVeilEl.style.background = isLight
+            ? 'radial-gradient(circle at center, #fffdf5 0%, #f9eccf 100%)'
+            : '#121118';
+        transitionVeilEl.style.opacity = String(startOp);
+        void transitionVeilEl.offsetWidth;
+
+        transitionVeilEl.style.transition = `opacity ${outMs}ms ease-in`;
+        transitionVeilEl.style.opacity = String(peakOpacity);
+
+        const mediaPromise = prepareSlotMedia(incomingIndex, scene);
+        mediaPromise.then(() => {
+            if (myToken === transitionToken) {
+                hideLoading();
+            }
+        });
+        scheduleTransitionTimer(async () => {
+            await mediaPromise;
+            if (myToken !== transitionToken) return;
+            hideLoading();
+
+            resetSlotVisuals(incomingIndex, 1, 2);
+            resetSlotVisuals(outgoingIndex, 0, 1);
+            stopSlotVideo(outgoingIndex);
+            settledSlotIndex = incomingIndex;
+
+            void transitionVeilEl.offsetWidth;
+            transitionVeilEl.style.transition = `opacity ${inMs}ms ease-out`;
+            transitionVeilEl.style.opacity = '0';
+        }, outMs);
+        return;
+    }
+
+    fadeOutVeilSmoothly();
+    await prepareSlotMedia(incomingIndex, scene);
+    if (myToken !== transitionToken) return;
+    hideLoading();
+
+    if (effect === 'instant' || prevIndex < 0) {
+        resetSlotVisuals(incomingIndex, 1, 2);
+        resetSlotVisuals(outgoingIndex, 0, 1);
+        stopSlotVideo(outgoingIndex);
+        settledSlotIndex = incomingIndex;
+        return;
+    }
+
+    if (effect === 'reduced-fade' || effect === 'crossfade') {
+        const durMs = effect === 'reduced-fade' ? 220 : 600;
+        resetSlotVisuals(incomingIndex, 0, 2);
+        resetSlotVisuals(outgoingIndex, 1, 1);
+        void incomingSlot.offsetWidth;
+
+        incomingSlot.style.transition = `opacity ${durMs}ms ease-in-out`;
+        outgoingSlot.style.transition = `opacity ${durMs}ms ease-in-out`;
+        incomingSlot.style.opacity = '1';
+        outgoingSlot.style.opacity = '0';
+        settledSlotIndex = incomingIndex;
+
+        scheduleTransitionTimer(() => {
+            if (myToken !== transitionToken) return;
+            stopSlotVideo(outgoingIndex);
+        }, durMs + 40);
+        return;
+    }
+
+    if (effect === 'page-turn') {
+        const stageW = sceneStageEl && sceneStageEl.clientWidth ? sceneStageEl.clientWidth : 1280;
+        const startClip = direction === 'forward' ? 'inset(0 0 0 100%)' : 'inset(0 100% 0 0)';
+        const endClip = 'inset(0 0 0 0%)';
+        const outShift = direction === 'forward' ? '-4%' : '4%';
+        const shadowStart = direction === 'forward' ? stageW : -56;
+        const shadowEnd = direction === 'forward' ? -56 : stageW;
+
+        incomingSlot.style.transition = 'none';
+        incomingSlot.style.zIndex = '3';
+        incomingSlot.style.opacity = '1';
+        incomingSlot.style.transform = 'none';
+        incomingSlot.style.clipPath = startClip;
+        incomingSlot.style.webkitClipPath = startClip;
+
+        outgoingSlot.style.transition = 'none';
+        outgoingSlot.style.zIndex = '1';
+        outgoingSlot.style.opacity = '1';
+        outgoingSlot.style.transform = 'translateX(0)';
+
+        pageShadowEl.style.transition = 'none';
+        pageShadowEl.style.transform = `translateX(${shadowStart}px)`;
+        pageShadowEl.style.opacity = '0.9';
+
+        void incomingSlot.offsetWidth;
+
+        const ease = 'cubic-bezier(0.25, 0.85, 0.35, 1)';
+        incomingSlot.style.transition = `clip-path 680ms ${ease}`;
+        incomingSlot.style.clipPath = endClip;
+        incomingSlot.style.webkitClipPath = endClip;
+
+        outgoingSlot.style.transition = `transform 680ms ${ease}, opacity 680ms ease`;
+        outgoingSlot.style.transform = `translateX(${outShift})`;
+        outgoingSlot.style.opacity = '0.72';
+
+        pageShadowEl.style.transition = `transform 680ms ${ease}, opacity 680ms ease-out`;
+        pageShadowEl.style.transform = `translateX(${shadowEnd}px)`;
+        pageShadowEl.style.opacity = '0';
+
+        settledSlotIndex = incomingIndex;
+
+        scheduleTransitionTimer(() => {
+            if (myToken !== transitionToken) return;
+            resetSlotVisuals(incomingIndex, 1, 2);
+            resetSlotVisuals(outgoingIndex, 0, 1);
+            stopSlotVideo(outgoingIndex);
+        }, 710);
+        return;
+    }
+
+    if (effect === 'iris-open') {
+        incomingSlot.style.transition = 'none';
+        incomingSlot.style.zIndex = '3';
+        incomingSlot.style.opacity = '1';
+        incomingSlot.style.transform = 'none';
+        incomingSlot.style.clipPath = 'circle(0% at 50% 50%)';
+        incomingSlot.style.webkitClipPath = 'circle(0% at 50% 50%)';
+
+        outgoingSlot.style.transition = 'none';
+        outgoingSlot.style.zIndex = '1';
+        outgoingSlot.style.opacity = '1';
+
+        void incomingSlot.offsetWidth;
+        incomingSlot.style.transition = 'clip-path 700ms cubic-bezier(0.22, 1, 0.36, 1)';
+        incomingSlot.style.clipPath = 'circle(78% at 50% 50%)';
+        incomingSlot.style.webkitClipPath = 'circle(78% at 50% 50%)';
+        settledSlotIndex = incomingIndex;
+
+        scheduleTransitionTimer(() => {
+            if (myToken !== transitionToken) return;
+            resetSlotVisuals(incomingIndex, 1, 2);
+            resetSlotVisuals(outgoingIndex, 0, 1);
+            stopSlotVideo(outgoingIndex);
+        }, 730);
+        return;
+    }
+
+    if (effect === 'soft-wipe') {
+        const inFrom = direction === 'forward' ? '10%' : '-10%';
+        const outTo = direction === 'forward' ? '-10%' : '10%';
+
+        incomingSlot.style.transition = 'none';
+        incomingSlot.style.zIndex = '3';
+        incomingSlot.style.opacity = '0';
+        incomingSlot.style.clipPath = 'none';
+        incomingSlot.style.webkitClipPath = 'none';
+        incomingSlot.style.transform = `translateX(${inFrom})`;
+
+        outgoingSlot.style.transition = 'none';
+        outgoingSlot.style.zIndex = '1';
+        outgoingSlot.style.opacity = '1';
+        outgoingSlot.style.transform = 'translateX(0)';
+
+        void incomingSlot.offsetWidth;
+        const ease = 'cubic-bezier(0.22, 1, 0.36, 1)';
+        incomingSlot.style.transition = `transform 550ms ${ease}, opacity 550ms ease`;
+        incomingSlot.style.transform = 'translateX(0)';
+        incomingSlot.style.opacity = '1';
+
+        outgoingSlot.style.transition = `transform 550ms ${ease}, opacity 550ms ease`;
+        outgoingSlot.style.transform = `translateX(${outTo})`;
+        outgoingSlot.style.opacity = '0';
+
+        settledSlotIndex = incomingIndex;
+
+        scheduleTransitionTimer(() => {
+            if (myToken !== transitionToken) return;
+            resetSlotVisuals(incomingIndex, 1, 2);
+            resetSlotVisuals(outgoingIndex, 0, 1);
+            stopSlotVideo(outgoingIndex);
+        }, 580);
+        return;
+    }
+
+    if (effect === 'zoom-dissolve') {
+        incomingSlot.style.transition = 'none';
+        incomingSlot.style.zIndex = '3';
+        incomingSlot.style.opacity = '0';
+        incomingSlot.style.clipPath = 'none';
+        incomingSlot.style.webkitClipPath = 'none';
+        incomingSlot.style.transform = 'scale(1.06)';
+
+        outgoingSlot.style.transition = 'none';
+        outgoingSlot.style.zIndex = '1';
+        outgoingSlot.style.opacity = '1';
+        outgoingSlot.style.transform = 'scale(1)';
+
+        void incomingSlot.offsetWidth;
+        incomingSlot.style.transition = 'transform 660ms ease-out, opacity 660ms ease-out';
+        incomingSlot.style.transform = 'scale(1)';
+        incomingSlot.style.opacity = '1';
+
+        outgoingSlot.style.transition = 'opacity 660ms ease-out';
+        outgoingSlot.style.opacity = '0';
+
+        settledSlotIndex = incomingIndex;
+
+        scheduleTransitionTimer(() => {
+            if (myToken !== transitionToken) return;
+            resetSlotVisuals(incomingIndex, 1, 2);
+            resetSlotVisuals(outgoingIndex, 0, 1);
+            stopSlotVideo(outgoingIndex);
+        }, 690);
+    }
 }
 
 function renderCurrentSentence() {
@@ -1586,13 +2185,8 @@ function renderCurrentSentence() {
     const scene = currentBook.scenes[currentSceneIndex];
 
     if (scene.id.endsWith('-end')) {
-        const div = document.createElement('div');
-        div.className = 'the-end-text fade-in';
-        div.innerHTML = "おしまい";
-        sceneTextEl.appendChild(div);
-        
         if (currentBook && currentBook.scenes) {
-            prevBtn.disabled = false;
+            prevBtn.disabled = currentBook.scenes.length <= 1;
             nextBtn.disabled = true;
         }
         return;
@@ -1609,7 +2203,7 @@ function renderCurrentSentence() {
     
     if (currentBook && currentBook.scenes) {
         prevBtn.disabled = currentSceneIndex === 0 && currentSentenceIndex === 0;
-        nextBtn.disabled = currentSceneIndex === currentBook.scenes.length - 1 && currentSentenceIndex === currentSceneSentences.length - 1;
+        nextBtn.disabled = scene.id.endsWith('-end') || (currentSceneIndex === currentBook.scenes.length - 1 && currentSentenceIndex >= currentSceneSentences.length - 1);
     }
 }
 
@@ -1630,12 +2224,31 @@ function openBook(bookId) {
     startInitialUIHideTimer();
 
     if (currentBook.scenes && currentBook.scenes.length > 0) {
+        lastRenderedSceneIndex = -1;
         // 最初の2シーンを先読み開始
         preloadNextScene(-1); // index 0を先読み
         preloadNextScene(0);  // index 1を先読み
         renderScene(0);
     } else {
-        sceneImageEl.style.backgroundImage = `url('${currentBook.cover}')`;
+        lastRenderedSceneIndex = -1;
+        clearPendingTransitionTimers();
+        cancelSlotPrepare(0);
+        cancelSlotPrepare(1);
+        settledSlotIndex = 0;
+        resetSlotVisuals(0, 1, 2);
+        resetSlotVisuals(1, 0, 1);
+        stopSlotVideo(0);
+        stopSlotVideo(1);
+        if (transitionVeilEl) {
+            transitionVeilEl.style.transition = 'none';
+            transitionVeilEl.style.opacity = '0';
+        }
+        bookContainerEl.classList.remove('is-end-scene');
+        theEndOverlay.classList.add('hidden');
+        if (slotParts[0].imgEl) {
+            slotParts[0].imgEl.classList.remove('hidden');
+            slotParts[0].imgEl.style.backgroundImage = `url('${currentBook.cover}')`;
+        }
         const span = document.createElement('span');
         span.className = 'sentence';
         span.innerHTML = "このお話は じゅんびちゅう です。";
@@ -1650,7 +2263,15 @@ function openBook(bookId) {
 function closeBook() {
     currentBook = null;
     currentSceneIndex = 0;
+    lastRenderedSceneIndex = -1;
+    transitionToken++;
+    clearPendingTransitionTimers();
+    cancelSlotPrepare(0);
+    cancelSlotPrepare(1);
+    hideLoading();
     clearUITimeout();
+    bookContainerEl.classList.remove('is-end-scene');
+    theEndOverlay.classList.add('hidden');
     if (typeof appContainerEl !== 'undefined' && appContainerEl) {
         appContainerEl.classList.remove('ui-hidden');
     }
@@ -1662,9 +2283,20 @@ function closeBook() {
     controlsEl.classList.add('hidden');
     progressContainerEl.classList.add('hidden');
     bookshelfContainer.classList.remove('hidden');
-    
-    sceneVideoEl.pause();
-    sceneVideoEl.src = "";
+
+    stopSlotVideo(0);
+    stopSlotVideo(1);
+    settledSlotIndex = 0;
+    resetSlotVisuals(0, 0, 1);
+    resetSlotVisuals(1, 0, 1);
+    if (transitionVeilEl) {
+        transitionVeilEl.style.transition = 'none';
+        transitionVeilEl.style.opacity = '0';
+    }
+    if (pageShadowEl) {
+        pageShadowEl.style.transition = 'none';
+        pageShadowEl.style.opacity = '0';
+    }
 }
 
 function renderBookshelf() {
@@ -1717,7 +2349,7 @@ nextBtn.addEventListener('click', (e) => {
 });
 
 bookContainerEl.addEventListener('click', (e) => {
-    if (e.target.closest('.controls') || e.target.closest('#top-controls') || e.target.closest('button')) return;
+    if (e.target.closest('.controls') || e.target.closest('#top-controls') || e.target.closest('#header') || e.target.closest('.the-end-overlay') || e.target.closest('button')) return;
     advanceNext();
 });
 
@@ -1734,7 +2366,9 @@ toggleTextBtn.addEventListener('click', () => {
 
 muteBtn.addEventListener('click', () => {
     isGlobalMuted = !isGlobalMuted;
-    sceneVideoEl.muted = isGlobalMuted;
+    slotParts.forEach(part => {
+        if (part.vidEl) part.vidEl.muted = isGlobalMuted;
+    });
     if (isGlobalMuted) {
         muteBtn.textContent = '🔇 音をだす';
     } else {
@@ -1749,7 +2383,10 @@ renderBookshelf();
 window.addEventListener('keydown', (e) => {
     if (!currentBook || !currentBook.scenes || currentBook.scenes.length === 0) return;
     
-    if (e.key === 'ArrowRight' || e.key === 'Enter') {
+    if (e.key === 'ArrowRight') {
+        advanceNext();
+    } else if (e.key === 'Enter') {
+        if (e.target && e.target.closest && e.target.closest('button')) return;
         advanceNext();
     } else if (e.key === 'ArrowLeft') {
         advancePrev();
@@ -1802,12 +2439,16 @@ let initialHideTimeout = null;
 
 // 絵本を開いた直後に一度だけ自動で隠すタイマーを開始する関数
 function startInitialUIHideTimer() {
-    appContainerEl.classList.remove('ui-hidden');
+    if (appContainerEl) {
+        appContainerEl.classList.remove('ui-hidden');
+    }
     if (initialHideTimeout) {
         clearTimeout(initialHideTimeout);
     }
     initialHideTimeout = setTimeout(() => {
-        appContainerEl.classList.add('ui-hidden');
+        if (appContainerEl) {
+            appContainerEl.classList.add('ui-hidden');
+        }
     }, 3000);
 }
 
@@ -1815,13 +2456,15 @@ function clearUITimeout() {
     if (initialHideTimeout) {
         clearTimeout(initialHideTimeout);
     }
-    appContainerEl.classList.remove('ui-hidden');
+    if (appContainerEl) {
+        appContainerEl.classList.remove('ui-hidden');
+    }
 }
 
 // 絵本の画面中央をクリック/タップした時にUIをトグルする
 bookContainer.addEventListener('click', (e) => {
-    // 操作ボタンやテキストエリアを押した場合は反応させない
-    if (e.target.closest('.controls') || e.target.closest('#top-controls') || e.target.closest('#header') || e.target.closest('.glass-panel')) {
+    // 操作ボタンやテキストエリア、終了画面を押した場合は反応させない
+    if (e.target.closest('.controls') || e.target.closest('#top-controls') || e.target.closest('#header') || e.target.closest('.glass-panel') || e.target.closest('.the-end-overlay') || e.target.closest('button')) {
         return;
     }
     

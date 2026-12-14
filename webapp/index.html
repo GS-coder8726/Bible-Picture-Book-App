@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="description" content="子ども向けの聖書の絵本アプリ。天地創造やアダムとエバなど、聖書のお話を美しいイラストと一緒に楽しめます。">
     <title>せいしょえほん 〜かみさまの おはなし〜</title>
-    <link rel="stylesheet" href="styles.css?v=5">
+    <link rel="stylesheet" href="styles.css?v=8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -51,8 +51,18 @@
             <button id="toggle-text-btn" class="toggle-btn">文字をかくす</button>
         </div>
         <div id="book-container" class="fade-in hidden">
-            <div id="scene-image" class="scene-image"></div>
-            <video id="scene-video" class="scene-image hidden" autoplay loop playsinline></video>
+            <div id="scene-stage" class="scene-stage">
+                <div id="slot-a" class="scene-slot">
+                    <div id="scene-image" class="scene-image"></div>
+                    <video id="scene-video" class="scene-image hidden" autoplay loop playsinline></video>
+                </div>
+                <div id="slot-b" class="scene-slot">
+                    <div class="scene-image"></div>
+                    <video class="scene-image hidden" autoplay loop playsinline></video>
+                </div>
+                <div id="transition-veil" class="transition-veil" aria-hidden="true"></div>
+                <div id="page-turn-shadow" class="page-turn-shadow" aria-hidden="true"></div>
+            </div>
             <div class="glass-panel">
                 <p id="scene-text"></p>
             </div>
@@ -73,6 +83,6 @@
             <div id="progress" class="progress"></div>
         </div>
     </div>
-    <script src="app.js?v=12" defer></script>
+    <script src="app.js?v=17" defer></script>
 </body>
 </html>
